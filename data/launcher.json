@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:13:04.826Z",
+ "generatedAt": "2026-12-12T21:51:35.443Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -43,6 +43,12 @@
   },
   "8bitninja64/HangtimeRecomp": {
    "id": "hangtimerecomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-10-31"
+  },
+  "8bitninja64/NFLBlitz2003-PC": {
+   "id": "nflblitz2003-pc",
    "easy": true,
    "own": true,
    "since": "2026-10-31"
@@ -625,6 +631,12 @@
    "own": true,
    "since": "2026-12-09"
   },
+  "CaiusCodes/Breakdown-Xbox-PC-Recomp": {
+   "id": "breakdown-xbox-pc-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-05"
+  },
   "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp": {
    "id": "goldeneye-007-xbla-pc-recomp",
    "easy": true,
@@ -716,6 +728,12 @@
    "easy": true,
    "own": true,
    "since": "2026-11-16"
+  },
+  "cheviman/sunset-port": {
+   "id": "sunset-port",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "cheviman/tmnt-port": {
    "id": "tmnt-port",
@@ -1134,6 +1152,12 @@
    "own": true,
    "since": "2026-12-10"
   },
+  "Drakfix/MML_Modernization-Project": {
+   "id": "mml-modernization-project",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
+  },
   "drakolordx7/KillzoneRecomp": {
    "id": "killzonerecomp",
    "easy": false,
@@ -1432,7 +1456,7 @@
   "FractalEngineer/Medal-Of-Honor-PSX-Recomp": {
    "id": "medal-of-honor-psx-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp": {
    "id": "medal-of-honor-underground-psx-recomp",
@@ -1559,6 +1583,12 @@
    "easy": true,
    "own": true,
    "since": "2026-12-10"
+  },
+  "gminustwo/albs": {
+   "id": "albs",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "gminustwo/mgs-snakes": {
    "id": "mgs-snakes",
@@ -1966,6 +1996,12 @@
    "easy": false,
    "own": false
   },
+  "IlluminaeX/Recompful-Joe": {
+   "id": "recompful-joe",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-08"
+  },
   "Imadynamo/RogueSquadronRecomp": {
    "id": "roguesquadronrecomp",
    "easy": false,
@@ -2101,6 +2137,12 @@
   },
   "jeremybris/JadeEmpire-Recompiled": {
    "id": "jadeempire-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
+  },
+  "jeremybris/Riddick-Recompiled": {
+   "id": "riddick-recompiled",
    "easy": true,
    "own": true,
    "since": "2026-12-12"
@@ -3047,6 +3089,11 @@
    "easy": false,
    "own": true
   },
+  "mstan/JerseyDevilRecomp": {
+   "id": "jerseydevilrecomp",
+   "easy": false,
+   "own": false
+  },
   "mstan/LegendOfZeldaNESRecomp": {
    "id": "legendofzeldanesrecomp",
    "easy": false,
@@ -3633,6 +3680,11 @@
    "easy": false,
    "own": false
   },
+  "PeriBluGaming/BugsBunnyLostinTimeRecomp": {
+   "id": "bugsbunnylostintimerecomp",
+   "easy": false,
+   "own": false
+  },
   "PeriBluGaming/ToyStory2Recomp": {
    "id": "toystory2recomp",
    "easy": false,
@@ -3808,6 +3860,18 @@
    "id": "genma-recomp",
    "easy": false,
    "own": false
+  },
+  "rages4calm/FinalFantasyMysticQuestSNESRecomp": {
+   "id": "finalfantasymysticquestsnesrecomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-09"
+  },
+  "rages4calm/LagoonSNESRecomp": {
+   "id": "lagoonsnesrecomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-10-31"
   },
   "Raikaru/Izanagi": {
    "id": "izanagi",

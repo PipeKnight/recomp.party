@@ -353,6 +353,34 @@
    "height": 533
   }
  },
+ "Q45028": {
+  "title": "Halo 4",
+  "year": 2012,
+  "released": "2012-11-06",
+  "developers": [
+   "Certain Affinity",
+   "Halo Studios"
+  ],
+  "publishers": [
+   "Xbox Game Studios"
+  ],
+  "genres": [
+   "first-person shooter"
+  ],
+  "series": [],
+  "stores": {
+   "steam": "1064273",
+   "msstore": "c26xnflhtsgh"
+  },
+  "wikipedia": "Halo 4",
+  "igdb": "halo-4",
+  "mobygames": "halo-4",
+  "cover": {
+   "igdbImage": "co1xhf",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q49607": {
   "title": "The Elder Scrolls IV: Oblivion",
   "year": 2006,
@@ -1562,7 +1590,7 @@
   ],
   "wikipedia": "Need for Speed: Carbon",
   "igdb": "need-for-speed-carbon",
-  "mobygames": "need-for-speed-carbon",
+  "mobygames": "need-for-speed-carbon-collectors-edition",
   "cover": {
    "igdbImage": "co209k",
    "width": 400,
@@ -1968,7 +1996,7 @@
   },
   "wikipedia": "Batman: Arkham City",
   "igdb": "batman-arkham-city",
-  "mobygames": "batman-arkham-city-game-of-the-year-edition",
+  "mobygames": "batman-arkham-city-collectors-edition",
   "cover": {
    "igdbImage": "co1voh",
    "width": 400,
@@ -2052,7 +2080,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-gold-edition",
+  "mobygames": "call-of-duty-3-special-edition",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2320,10 +2348,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co5x34",
+   "igdbImage": "co3vzn",
    "width": 400,
    "height": 533
   }
@@ -3317,10 +3345,10 @@
    "gog": "game/earthworm_jim_2"
   },
   "wikipedia": "Earthworm Jim 2",
-  "igdb": "earthworm-jim-2--1",
+  "igdb": "earthworm-jim-2",
   "mobygames": "earthworm-jim-2",
   "cover": {
-   "igdbImage": "co6fik",
+   "igdbImage": "co289m",
    "width": 400,
    "height": 533
   }
@@ -4042,10 +4070,10 @@
   ],
   "series": [],
   "wikipedia": "Donald Duck: Goin' Quackers",
-  "igdb": "disneys-donald-duck-goin-quackers",
+  "igdb": "disneys-donald-duck-goin-quackers--1",
   "mobygames": "disneys-donald-duck-goin-quackers",
   "cover": {
-   "igdbImage": "co31a1",
+   "igdbImage": "co434q",
    "width": 400,
    "height": 533
   }
@@ -4719,10 +4747,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess--1",
+  "igdb": "the-legend-of-zelda-twilight-princess",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3w1h",
+   "igdbImage": "co3mtv",
    "width": 400,
    "height": 533
   }
@@ -4881,10 +4909,10 @@
    "Harry Potter"
   ],
   "wikipedia": "Harry Potter and the Prisoner of Azkaban (video game)",
-  "igdb": "harry-potter-and-the-prisoner-of-azkaban--2",
+  "igdb": "harry-potter-and-the-prisoner-of-azkaban",
   "mobygames": "harry-potter-and-the-prisoner-of-azkaban",
   "cover": {
-   "igdbImage": "co3rbs",
+   "igdbImage": "co20dp",
    "width": 400,
    "height": 533
   }
@@ -6394,7 +6422,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2_",
+  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -6478,7 +6506,7 @@
   },
   "wikipedia": "The Witcher 2: Assassins of Kings",
   "igdb": "the-witcher-2-assassins-of-kings",
-  "mobygames": "witcher-2-assassins-of-kings-enhanced-edition",
+  "mobygames": "witcher-2-assassins-of-kings",
   "cover": {
    "igdbImage": "co1wy4",
    "width": 400,
@@ -7855,6 +7883,32 @@
    "height": 533
   }
  },
+ "Q1071800": {
+  "title": "The Chronicles of Riddick: Escape from Butcher Bay",
+  "year": 2004,
+  "released": "2004-06-01",
+  "developers": [
+   "Starbreeze Studios"
+  ],
+  "publishers": [
+   "Vivendi Games"
+  ],
+  "genres": [
+   "first-person shooter",
+   "science fiction video game"
+  ],
+  "series": [
+   "The Chronicles of Riddick"
+  ],
+  "wikipedia": "The Chronicles of Riddick: Escape from Butcher Bay",
+  "igdb": "the-chronicles-of-riddick-escape-from-butcher-bay",
+  "mobygames": "chronicles-of-riddick-escape-from-butcher-bay",
+  "cover": {
+   "igdbImage": "co1mp7",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q1072820": {
   "title": "Metal Slug X",
   "year": 1999,
@@ -8366,7 +8420,7 @@
   },
   "wikipedia": "Jade Empire",
   "igdb": "jade-empire-special-edition",
-  "mobygames": "jade-empire-limited-edition",
+  "mobygames": "jade-empire",
   "cover": {
    "igdbImage": "co21x0",
    "width": 400,
@@ -8625,10 +8679,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition",
+  "igdb": "deadly-premonition-directors-cut",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cobmod",
+   "igdbImage": "cob3oz",
    "width": 400,
    "height": 533
   }
@@ -9239,6 +9293,27 @@
    "igdbImage": "co2w3m",
    "width": 400,
    "height": 533
+  }
+ },
+ "Q1249187": {
+  "title": "Final Fantasy Mystic Quest",
+  "year": 1992,
+  "released": "1992-10-05",
+  "developers": [
+   "Square"
+  ],
+  "publishers": [],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [],
+  "wikipedia": "Final Fantasy Mystic Quest",
+  "igdb": "final-fantasy-mystic-quest",
+  "mobygames": "final-fantasy-mystic-quest",
+  "cover": {
+   "igdbImage": "co2y0b",
+   "width": 400,
+   "height": 534
   }
  },
  "Q1255566": {
@@ -9918,6 +9993,29 @@
   "mobygames": "rayman-3-hoodlum-havoc",
   "cover": {
    "igdbImage": "co3jky",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q1431340": {
+  "title": "Metropolis Street Racer",
+  "year": 2000,
+  "released": "2000-11-03",
+  "developers": [
+   "Bizarre Creations"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [],
+  "wikipedia": "Metropolis Street Racer",
+  "igdb": "metropolis-street-racer",
+  "mobygames": "metropolis-street-racer",
+  "cover": {
+   "igdbImage": "co9aei",
    "width": 400,
    "height": 533
   }
@@ -11422,6 +11520,30 @@
    "igdbImage": "coawah",
    "width": 400,
    "height": 534
+  }
+ },
+ "Q1886410": {
+  "title": "Viewtiful Joe",
+  "year": 2003,
+  "released": "2003-06-26",
+  "developers": [
+   "Clover Studio"
+  ],
+  "publishers": [
+   "Capcom"
+  ],
+  "genres": [
+   "action game",
+   "platform game"
+  ],
+  "series": [],
+  "wikipedia": "Viewtiful Joe (video game)",
+  "igdb": "viewtiful-joe",
+  "mobygames": "viewtiful-joe",
+  "cover": {
+   "igdbImage": "co6nqo",
+   "width": 400,
+   "height": 533
   }
  },
  "Q1886919": {
@@ -13014,6 +13136,29 @@
    "height": 533
   }
  },
+ "Q2258213": {
+  "title": "Virtua Fighter 4",
+  "year": 2002,
+  "released": "2002-01-31",
+  "developers": [
+   "Sega AM2"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "3D fighting game"
+  ],
+  "series": [],
+  "wikipedia": "Virtua Fighter 4",
+  "igdb": "virtua-fighter-4",
+  "mobygames": "virtua-fighter-4",
+  "cover": {
+   "igdbImage": "co849r",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2262840": {
   "title": "DonPachi",
   "year": 1995,
@@ -13760,7 +13905,7 @@
   ],
   "wikipedia": "Fatal Frame (video game)",
   "igdb": "fatal-frame",
-  "mobygames": "fatal-frame_",
+  "mobygames": "fatal-frame",
   "cover": {
    "igdbImage": "co9jki",
    "width": 400,
@@ -14018,10 +14163,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Two Towers (video game)",
-  "igdb": "the-lord-of-the-rings-the-two-towers--1",
+  "igdb": "the-lord-of-the-rings-the-two-towers",
   "mobygames": "lord-of-the-rings-the-two-towers",
   "cover": {
-   "igdbImage": "co437y",
+   "igdbImage": "cod74h",
    "width": 400,
    "height": 533
   }
@@ -15817,6 +15962,29 @@
    "height": 533
   }
  },
+ "Q2603276": {
+  "title": "Bugs Bunny: Lost in Time",
+  "year": 1999,
+  "released": "1999-05-31",
+  "developers": [
+   "Behaviour Interactive"
+  ],
+  "publishers": [
+   "Infogrames"
+  ],
+  "genres": [
+   "platform game"
+  ],
+  "series": [],
+  "wikipedia": "Bugs Bunny: Lost in Time",
+  "igdb": "bugs-bunny-lost-in-time",
+  "mobygames": "bugs-bunny-lost-in-time",
+  "cover": {
+   "igdbImage": "co7k5d",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2603521": {
   "title": "Guitar Hero: Van Halen",
   "year": 2009,
@@ -16774,6 +16942,31 @@
    "height": 533
   }
  },
+ "Q2714858": {
+  "title": "Xenosaga Episode I",
+  "year": 2002,
+  "released": "2002-02-28",
+  "developers": [
+   "Monolith Soft Inc."
+  ],
+  "publishers": [
+   "Namco"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [
+   "Xenosaga"
+  ],
+  "wikipedia": "Xenosaga Episode I",
+  "igdb": "xenosaga-episode-i-der-wille-zur-macht",
+  "mobygames": "xenosaga-episode-i-der-wille-zur-macht",
+  "cover": {
+   "igdbImage": "co2606",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2715810": {
   "title": ".hack//Infection",
   "year": 2002,
@@ -17282,10 +17475,10 @@
    "Bloody Roar"
   ],
   "wikipedia": "Bloody Roar Extreme",
-  "igdb": "bloody-roar-extreme",
+  "igdb": "bloody-roar-primal-fury",
   "mobygames": "bloody-roar-primal-fury",
   "cover": {
-   "igdbImage": "co7xrq",
+   "igdbImage": "co4t49",
    "width": 400,
    "height": 533
   }
@@ -18508,6 +18701,30 @@
    "height": 533
   }
  },
+ "Q3281601": {
+  "title": "Jersey Devil",
+  "year": 1997,
+  "released": "1997-12-12",
+  "developers": [
+   "Behaviour Interactive"
+  ],
+  "publishers": [
+   "Ocean Software"
+  ],
+  "genres": [
+   "halloween video game",
+   "platform game"
+  ],
+  "series": [],
+  "wikipedia": "Jersey Devil (video game)",
+  "igdb": "jersey-devil",
+  "mobygames": "jersey-devil",
+  "cover": {
+   "igdbImage": "co4v8z",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q3282847": {
   "title": "Turok: Rage Wars",
   "year": 1999,
@@ -18529,6 +18746,29 @@
   "mobygames": "turok-rage-wars",
   "cover": {
    "igdbImage": "co2zqu",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q3284742": {
+  "title": "Samurai Shodown: Warriors Rage",
+  "year": 2000,
+  "released": "2000-04-18",
+  "developers": [
+   "SNK"
+  ],
+  "publishers": [
+   "SNK"
+  ],
+  "genres": [
+   "fighting game"
+  ],
+  "series": [],
+  "wikipedia": "Samurai Shodown: Warriors Rage",
+  "igdb": "samurai-shodown-warriors-rage",
+  "mobygames": "samurai-shodown-warriors-rage",
+  "cover": {
+   "igdbImage": "co9vz7",
    "width": 400,
    "height": 533
   }
@@ -20770,6 +21010,30 @@
    "height": 533
   }
  },
+ "Q6472552": {
+  "title": "Lagoon",
+  "year": 1990,
+  "released": "1990-09-12",
+  "developers": [
+   "Zoom"
+  ],
+  "publishers": [
+   "Kemco"
+  ],
+  "genres": [
+   "action role-playing game",
+   "role-playing video game"
+  ],
+  "series": [],
+  "wikipedia": "Lagoon (video game)",
+  "igdb": "lagoon",
+  "mobygames": "lagoon",
+  "cover": {
+   "igdbImage": "co2en1",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q6507722": {
   "title": "Mario Party",
   "year": 1998,
@@ -21848,7 +22112,7 @@
   ],
   "wikipedia": "Drakengard 3",
   "igdb": "drakengard-3",
-  "mobygames": "drakengard-3",
+  "mobygames": "drakengard-3-collectors-edition",
   "cover": {
    "igdbImage": "coccwj",
    "width": 400,
@@ -22288,10 +22552,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker",
+  "igdb": "captain-toad-treasure-tracker--1",
   "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co213z",
+   "igdbImage": "co9v2d",
    "width": 400,
    "height": 533
   }
@@ -22769,7 +23033,7 @@
   },
   "wikipedia": "Nier: Automata",
   "igdb": "nier-automata",
-  "mobygames": "nier-automata",
+  "mobygames": "nier-automata-black-box-edition",
   "cover": {
    "igdbImage": "co5pcj",
    "width": 400,
@@ -23723,6 +23987,29 @@
   "mobygames": "luigis-mansion-3",
   "cover": {
    "igdbImage": "co22a9",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q56688283": {
+  "title": "NFL Blitz 20-03",
+  "year": 2002,
+  "released": "2002-08-12",
+  "developers": [
+   "Point of View, Inc."
+  ],
+  "publishers": [
+   "Midway Home Entertainment"
+  ],
+  "genres": [
+   "American football video game"
+  ],
+  "series": [],
+  "wikipedia": "NFL Blitz 2003",
+  "igdb": "nfl-blitz-2003",
+  "mobygames": "nfl-blitz-20-03",
+  "cover": {
+   "igdbImage": "co6ue7",
    "width": 400,
    "height": 533
   }
