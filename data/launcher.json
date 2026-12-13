@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:41:32.793Z",
+ "generatedAt": "2026-12-13T21:54:12.400Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -79,6 +79,11 @@
    "easy": false,
    "own": false
   },
+  "abdiCobos/DivaExtendRecomp": {
+   "id": "divaextendrecomp",
+   "easy": false,
+   "own": false
+  },
   "abilliontokens/bustinout-recomp": {
    "id": "bustinout-recomp",
    "easy": false,
@@ -101,6 +106,11 @@
   },
   "abilliontokens/urbz-recomp": {
    "id": "urbz-recomp",
+   "easy": false,
+   "own": false
+  },
+  "acklavidian/decomp_wots2": {
+   "id": "decomp-wots2",
    "easy": false,
    "own": false
   },
@@ -158,6 +168,11 @@
   },
   "Aleph-One-Marathon/alephone": {
    "id": "alephone",
+   "easy": false,
+   "own": false
+  },
+  "alex-stampede/GRFS-Recomp": {
+   "id": "grfs-recomp",
    "easy": false,
    "own": false
   },
@@ -356,6 +371,11 @@
    "easy": false,
    "own": false
   },
+  "Asphaltian/pmd-green": {
+   "id": "pmd-green",
+   "easy": false,
+   "own": false
+  },
   "Atecep/50Cent-Bulletproof-PC-Port": {
    "id": "50cent-bulletproof-pc-port",
    "easy": true,
@@ -477,6 +497,11 @@
    "easy": false,
    "own": false
   },
+  "bigmak94/GalaxyQuest": {
+   "id": "galaxyquest",
+   "easy": false,
+   "own": false
+  },
   "BigSnek9/wario-world-recomp": {
    "id": "wario-world-recomp",
    "easy": false,
@@ -591,9 +616,8 @@
   },
   "Buguinha0202/SuperstarsRecomp": {
    "id": "superstarsrecomp",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-02"
+   "easy": false,
+   "own": false
   },
   "Buyukcaglar/NFS3": {
    "id": "nfs3",
@@ -651,8 +675,9 @@
   },
   "CaiusCodes/Perfect-Dark-XBLA-PC-Recomp": {
    "id": "perfect-dark-xbla-pc-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "CameronStorer/MKDSrust": {
    "id": "mkdsrust",
@@ -742,8 +767,9 @@
   },
   "chrissotraidis/bluewake": {
    "id": "bluewake",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "christianortel/skate2-recompile-pc": {
    "id": "skate2-recompile-pc",
@@ -970,6 +996,11 @@
    "easy": false,
    "own": false
   },
+  "darkuni/resident-evil-darkside-chronicles-recomp": {
+   "id": "resident-evil-darkside-chronicles-recomp",
+   "easy": false,
+   "own": false
+  },
   "DarthMDev/pmd-sky-recomp": {
    "id": "pmd-sky-recomp",
    "easy": false,
@@ -1118,8 +1149,9 @@
   },
   "djultra64/Fight-Night-Round-3-Recomp": {
    "id": "fight-night-round-3-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "doc-haz/infinite-undiscovery-recomp": {
    "id": "infinite-undiscovery-recomp",
@@ -1185,8 +1217,9 @@
   },
   "DrummingBird1/gow-psp-recomp": {
    "id": "gow-psp-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "DrummingBird1/sonic06-recomp": {
    "id": "sonic06-recomp",
@@ -1568,6 +1601,16 @@
    "easy": false,
    "own": false
   },
+  "gibletto/sfIII-cps3-port": {
+   "id": "sfiii-cps3-port",
+   "easy": false,
+   "own": false
+  },
+  "gibletto/sfIII2-cps3-port": {
+   "id": "sfiii2-cps3-port",
+   "easy": false,
+   "own": false
+  },
   "GioPixelGH/Crash-Twinsanity-Windows": {
    "id": "crash-twinsanity-windows",
    "easy": false,
@@ -1622,8 +1665,9 @@
   },
   "gminustwo/RondoRecomp": {
    "id": "rondorecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "gminustwo/ttydrecomp": {
    "id": "ttydrecomp",
@@ -1838,6 +1882,12 @@
    "easy": false,
    "own": false
   },
+  "hcc35980-ai/FASTFusion-Recomp": {
+   "id": "fastfusion-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-09"
+  },
   "hedge-dev/UnleashedRecomp": {
    "id": "unleashedrecomp",
    "easy": false,
@@ -1972,8 +2022,9 @@
   },
   "iCosiSenpai/age-of-decomp": {
    "id": "age-of-decomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "Ieatzcrayonz/MarioTennisRecomp": {
    "id": "mariotennisrecomp",
@@ -2014,8 +2065,9 @@
   },
   "imnotsharingmyname/pcportastrobot": {
    "id": "pcportastrobot",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "iMrBurn/wwe12-pc": {
    "id": "wwe12-pc",
@@ -2142,6 +2194,12 @@
   },
   "jeremybris/JadeEmpire-Recompiled": {
    "id": "jadeempire-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
+  },
+  "jeremybris/PathOfNeo-Recomp": {
+   "id": "pathofneo-recomp",
    "easy": true,
    "own": true,
    "since": "2026-12-12"
@@ -2514,8 +2572,9 @@
   },
   "linkssy2/DarkwatchDarkerEdition": {
    "id": "darkwatchdarkeredition",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "linkssy2/RoadRash64Recompiled": {
    "id": "roadrash64recompiled",
@@ -2524,8 +2583,9 @@
   },
   "linkssy2/UrbanChaosRiotResponseBurnerEdition": {
    "id": "urbanchaosriotresponseburneredition",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "linuxopt/mp4-recomp": {
    "id": "mp4-recomp",
@@ -2612,6 +2672,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-06"
+  },
+  "m1ndcrap/Cars-Race-O-Rama-Recompiled": {
+   "id": "cars-race-o-rama-recompiled",
+   "easy": false,
+   "own": false
   },
   "m1ndcrap/Sega-Superstars-Tennis-ReMatch": {
    "id": "sega-superstars-tennis-rematch",
@@ -2885,8 +2950,9 @@
   },
   "metrist38/fefw-recomp": {
    "id": "fefw-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "MiddleDucky/HP-COS-Xbox-Recomp": {
    "id": "hp-cos-xbox-recomp",
@@ -3278,6 +3344,11 @@
    "easy": false,
    "own": true
   },
+  "n64hub/excitebike-64-recomp": {
+   "id": "excitebike-64-recomp",
+   "easy": false,
+   "own": true
+  },
   "n64hub/f-zero-x-recomp": {
    "id": "f-zero-x-recomp",
    "easy": false,
@@ -3509,6 +3580,11 @@
    "easy": false,
    "own": false
   },
+  "ogdanimal/FFDimensions-Recomp": {
+   "id": "ffdimensions-recomp",
+   "easy": false,
+   "own": false
+  },
   "ogdanimal/HybridHeaven-Recomp": {
    "id": "hybridheaven-recomp",
    "easy": false,
@@ -3577,6 +3653,11 @@
   },
   "opentyrian/opentyrian": {
    "id": "opentyrian",
+   "easy": false,
+   "own": false
+  },
+  "OpokXeno/project-zohar": {
+   "id": "project-zohar",
    "easy": false,
    "own": false
   },
@@ -3671,6 +3752,11 @@
    "easy": false,
    "own": false
   },
+  "peachpuppy/Project-Ivalice-Playtest": {
+   "id": "project-ivalice-playtest",
+   "easy": false,
+   "own": false
+  },
   "PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid": {
    "id": "re5-steamversion-recompandroid",
    "easy": true,
@@ -3690,6 +3776,11 @@
   },
   "PepperBelly01/AARoaS-XBERecomp": {
    "id": "aaroas-xberecomp-2",
+   "easy": false,
+   "own": false
+  },
+  "PepperBelly01/GR2-XBERecomp": {
+   "id": "gr2-xberecomp",
    "easy": false,
    "own": false
   },
@@ -3764,6 +3855,11 @@
    "easy": false,
    "own": false
   },
+  "PotatoRecomp/Tekken6-XEXRecomp": {
+   "id": "tekken6-xexrecomp",
+   "easy": false,
+   "own": false
+  },
   "PoultryTumor/Evertopia": {
    "id": "evertopia",
    "easy": false,
@@ -3796,6 +3892,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-07"
+  },
+  "projectedan/CrisisLauncher": {
+   "id": "crisislauncher",
+   "easy": false,
+   "own": false
   },
   "projectedan/McRae05-XBE-Recomp": {
    "id": "mcrae05-xbe-recomp",
@@ -3849,6 +3950,11 @@
    "easy": false,
    "own": false
   },
+  "Qilin1066/RidgeRacer7--QilinRecomp": {
+   "id": "ridgeracer7-qilinrecomp",
+   "easy": false,
+   "own": true
+  },
   "qnfn/Driveclub-Port": {
    "id": "driveclub-port",
    "easy": false,
@@ -3896,6 +4002,12 @@
    "easy": true,
    "own": true,
    "since": "2026-12-09"
+  },
+  "Raikaru/Orpheus": {
+   "id": "orpheus",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-10"
   },
   "Rainchus/ChameleonTwist1-JP-Recomp": {
    "id": "chameleontwist1-jp-recomp",
@@ -4131,8 +4243,9 @@
   },
   "SamiEnazi/infamous2-port": {
    "id": "infamous2-port",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "samioan/gow-betrayal-remastered": {
    "id": "gow-betrayal-remastered",
@@ -4276,6 +4389,11 @@
   },
   "SerenityG4K/SpaceAnimalsRecomp": {
    "id": "spaceanimalsrecomp",
+   "easy": false,
+   "own": false
+  },
+  "sergiomanzur/ariaOfSorrow-recomp": {
+   "id": "ariaofsorrow-recomp",
    "easy": false,
    "own": false
   },
@@ -5033,6 +5151,12 @@
    "own": true,
    "since": "2026-11-13"
   },
+  "theurbanninja1993-sketch/vcs-recomp": {
+   "id": "vcs-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-05"
+  },
   "ThiagoFraga761/infamous2-pc": {
    "id": "infamous2-pc",
    "easy": false,
@@ -5055,6 +5179,11 @@
   },
   "tijayfly/gt64_recomp": {
    "id": "gt64-recomp",
+   "easy": false,
+   "own": false
+  },
+  "timboat/dark-souls-ps3-recomp": {
+   "id": "dark-souls-ps3-recomp",
    "easy": false,
    "own": false
   },
@@ -5093,6 +5222,11 @@
    "easy": false,
    "own": false
   },
+  "tmcleroy/fighting-vipers-recomp": {
+   "id": "fighting-vipers-recomp",
+   "easy": false,
+   "own": false
+  },
   "tmcleroy/muscle-march-recomp": {
    "id": "muscle-march-recomp",
    "easy": false,
@@ -5128,6 +5262,11 @@
    "easy": false,
    "own": false
   },
+  "ToShredsYouSay/RumbleRecomp": {
+   "id": "rumblerecomp",
+   "easy": false,
+   "own": false
+  },
   "troyedwardsjr/z2rs": {
    "id": "z2rs",
    "easy": false,
@@ -5145,8 +5284,9 @@
   },
   "tukidev-lgtm/Tera-recomp": {
    "id": "tera-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "tvall43/metal-arms-pc-port": {
    "id": "metal-arms-pc-port",
@@ -5672,6 +5812,11 @@
    "easy": true,
    "own": true,
    "since": "2026-11-29"
+  },
+  "ZoomiesZaggy/Space-Channel-5": {
+   "id": "space-channel-5",
+   "easy": false,
+   "own": false
   },
   "Zorkats/G-Diffuser": {
    "id": "g-diffuser",

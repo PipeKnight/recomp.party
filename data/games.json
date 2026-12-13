@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion_",
+  "mobygames": "elder-scrolls-iv-oblivion",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -594,10 +594,10 @@
    "msstore": "9n0rphxhhm4t"
   },
   "wikipedia": "Star Wars: The Clone Wars (video game)",
-  "igdb": "star-wars-the-clone-wars--1",
+  "igdb": "star-wars-the-clone-wars",
   "mobygames": "star-wars-the-clone-wars",
   "cover": {
-   "igdbImage": "co74k0",
+   "igdbImage": "co1p1l",
    "width": 400,
    "height": 533
   }
@@ -1452,7 +1452,7 @@
   },
   "wikipedia": "Call of Duty: World at War",
   "igdb": "call-of-duty-world-at-war",
-  "mobygames": "call-of-duty-world-at-war",
+  "mobygames": "call-of-duty-world-at-war-limited-collectors-edition",
   "cover": {
    "igdbImage": "co1wl8",
    "width": 400,
@@ -1509,7 +1509,7 @@
   },
   "wikipedia": "Assassin's Creed II",
   "igdb": "assassin-s-creed-ii",
-  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities",
+  "mobygames": "assassins-creed-ii-special-film-edition",
   "cover": {
    "igdbImage": "co1rcf",
    "width": 400,
@@ -1860,7 +1860,7 @@
   },
   "wikipedia": "Portal 2",
   "igdb": "portal-2",
-  "mobygames": "portal-2-sixense-motionpack",
+  "mobygames": "portal-2",
   "cover": {
    "igdbImage": "co1rs4",
    "width": 400,
@@ -2080,7 +2080,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-special-edition_",
+  "mobygames": "call-of-duty-3",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2348,10 +2348,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co5x34",
+   "igdbImage": "co3vzn",
    "width": 400,
    "height": 533
   }
@@ -2718,10 +2718,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co20of",
+   "igdbImage": "co2cjq",
    "width": 400,
    "height": 533
   }
@@ -2920,7 +2920,7 @@
   },
   "wikipedia": "Call of Duty: Modern Warfare 2",
   "igdb": "call-of-duty-modern-warfare-2",
-  "mobygames": "call-of-duty-modern-warfare-2",
+  "mobygames": "call-of-duty-modern-warfare-2-hardened-edition",
   "cover": {
    "igdbImage": "co3cwt",
    "width": 400,
@@ -3682,6 +3682,37 @@
   "mobygames": "capcom-vs-snk-2-mark-of-the-millennium",
   "cover": {
    "igdbImage": "co9djp",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q606894": {
+  "title": "Rayman Origins",
+  "year": 2011,
+  "released": "2011-11-15",
+  "developers": [
+   "Ubisoft Montpellier"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
+  "genres": [
+   "2D platform game"
+  ],
+  "series": [
+   "Rayman"
+  ],
+  "stores": {
+   "steam": "207490",
+   "gog": "game/rayman_origins",
+   "eshop": "rayman-origins-3ds",
+   "msstore": "brbvzf1t3gh3"
+  },
+  "wikipedia": "Rayman Origins",
+  "igdb": "rayman-origins",
+  "mobygames": "rayman-origins",
+  "cover": {
+   "igdbImage": "co1v7k",
    "width": 400,
    "height": 533
   }
@@ -4585,7 +4616,7 @@
   ],
   "wikipedia": "Harry Potter and the Chamber of Secrets (video game)",
   "igdb": "harry-potter-and-the-chamber-of-secrets",
-  "mobygames": "harry-potter-and-the-chamber-of-secrets_",
+  "mobygames": "harry-potter-and-the-chamber-of-secrets",
   "cover": {
    "igdbImage": "co20dl",
    "width": 400,
@@ -4707,6 +4738,37 @@
    "height": 533
   }
  },
+ "Q733992": {
+  "title": "Resident Evil 2",
+  "year": 1998,
+  "released": "1998-01-21",
+  "developers": [
+   "Capcom",
+   "Factor 5",
+   "Rockstar San Diego",
+   "Tiger Electronics"
+  ],
+  "publishers": [
+   "Capcom"
+  ],
+  "genres": [
+   "survival horror",
+   "zombie video game"
+  ],
+  "series": [],
+  "stores": {
+   "steam": "4249110",
+   "gog": "game/resident_evil_2"
+  },
+  "wikipedia": "Resident Evil 2",
+  "igdb": "resident-evil-2",
+  "mobygames": "resident-evil-2",
+  "cover": {
+   "igdbImage": "co2vz0",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q735242": {
   "title": "Dragon Ball: Raging Blast 2",
   "year": 2010,
@@ -4747,10 +4809,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess",
+  "igdb": "the-legend-of-zelda-twilight-princess--1",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3mtv",
+   "igdbImage": "co3w1h",
    "width": 400,
    "height": 533
   }
@@ -5964,7 +6026,7 @@
   ],
   "wikipedia": "The Legend of Zelda: The Wind Waker",
   "igdb": "the-legend-of-zelda-the-wind-waker",
-  "mobygames": "legend-of-zelda-the-wind-waker",
+  "mobygames": "legend-of-zelda-the-wind-waker-limited-edition",
   "cover": {
    "igdbImage": "co3ohz",
    "width": 400,
@@ -6422,7 +6484,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2_",
+  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -8219,6 +8281,30 @@
    "height": 533
   }
  },
+ "Q1138903": {
+  "title": "Iron Man 2",
+  "year": 2010,
+  "released": "2010-04-29",
+  "developers": [
+   "Sega Studios San Francisco"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "action game",
+   "action-adventure game"
+  ],
+  "series": [],
+  "wikipedia": "Iron Man 2 (video game)",
+  "igdb": "iron-man-2--1",
+  "mobygames": "iron-man-2",
+  "cover": {
+   "igdbImage": "co6sxm",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q1139007": {
   "title": "Need for Speed III: Hot Pursuit",
   "year": 1998,
@@ -8420,7 +8506,7 @@
   },
   "wikipedia": "Jade Empire",
   "igdb": "jade-empire",
-  "mobygames": "jade-empire",
+  "mobygames": "jade-empire-special-edition",
   "cover": {
    "igdbImage": "co21x1",
    "width": 400,
@@ -8519,7 +8605,7 @@
   "series": [],
   "wikipedia": "Resident Evil: The Darkside Chronicles",
   "igdb": "resident-evil-the-darkside-chronicles",
-  "mobygames": "biohazard-the-darkside-chronicles-collectors-package",
+  "mobygames": "resident-evil-the-darkside-chronicles",
   "cover": {
    "igdbImage": "co2wmx",
    "width": 400,
@@ -9081,6 +9167,30 @@
   "mobygames": "sid-meiers-civilization-revolution",
   "cover": {
    "igdbImage": "co2h29",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q1203242": {
+  "title": "The Matrix: Path of Neo",
+  "year": 2005,
+  "released": "2005-11-07",
+  "developers": [
+   "Shiny Entertainment"
+  ],
+  "publishers": [
+   "Atari, Inc."
+  ],
+  "genres": [
+   "post-apocalyptic video game",
+   "third-person shooter"
+  ],
+  "series": [],
+  "wikipedia": "The Matrix: Path of Neo",
+  "igdb": "the-matrix-path-of-neo",
+  "mobygames": "matrix-path-of-neo",
+  "cover": {
+   "igdbImage": "co1p2r",
    "width": 400,
    "height": 533
   }
@@ -11310,10 +11420,10 @@
   ],
   "series": [],
   "wikipedia": "Space Station Silicon Valley",
-  "igdb": "space-station-silicon-valley",
+  "igdb": "space-station-silicon-valley--1",
   "mobygames": "space-station-silicon-valley",
   "cover": {
-   "igdbImage": "co3woq",
+   "igdbImage": "co4b53",
    "width": 400,
    "height": 533
   }
@@ -11520,6 +11630,35 @@
    "igdbImage": "coawah",
    "width": 400,
    "height": 534
+  }
+ },
+ "Q1880781": {
+  "title": "Need for Speed: Most Wanted",
+  "year": 2012,
+  "released": "2012-10-30",
+  "developers": [
+   "Criterion Games"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [
+   "Need for Speed"
+  ],
+  "stores": {
+   "steam": "1262560",
+   "eshop": "need-for-speed-most-wanted-u-wii-u"
+  },
+  "wikipedia": "Need for Speed: Most Wanted (2012 video game)",
+  "igdb": "need-for-speed-most-wanted-53b9fef3-adb4-41a0-8ca0-ffcbb0060467",
+  "mobygames": "need-for-speed-most-wanted-u",
+  "cover": {
+   "igdbImage": "co20a5",
+   "width": 400,
+   "height": 533
   }
  },
  "Q1886410": {
@@ -11800,7 +11939,7 @@
   },
   "wikipedia": "Crimsonland",
   "igdb": "crimsonland",
-  "mobygames": "crimsonland_",
+  "mobygames": "crimsonland",
   "cover": {
    "igdbImage": "cod4wc",
    "width": 400,
@@ -12591,7 +12730,7 @@
   },
   "wikipedia": "Prototype 2",
   "igdb": "prototype-2",
-  "mobygames": "prototype-2-colossal-mayhem-pack",
+  "mobygames": "prototype-2",
   "cover": {
    "igdbImage": "co20jt",
    "width": 400,
@@ -12644,6 +12783,29 @@
   "mobygames": "burnout-3-takedown",
   "cover": {
    "igdbImage": "co1y53",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q2080522": {
+  "title": "Final Fantasy Dimensions",
+  "year": 2010,
+  "released": "2010-09-06",
+  "developers": [
+   "Matrix Software"
+  ],
+  "publishers": [
+   "Square Enix"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [],
+  "wikipedia": "Final Fantasy Dimensions",
+  "igdb": "final-fantasy-dimensions",
+  "mobygames": "final-fantasy-dimensions",
+  "cover": {
+   "igdbImage": "co1vjj",
    "width": 400,
    "height": 533
   }
@@ -13359,6 +13521,34 @@
    "height": 533
   }
  },
+ "Q2289776": {
+  "title": "Fatal Frame II: Crimson Butterfly",
+  "year": 2003,
+  "released": "2003-11-27",
+  "developers": [
+   "Koei Tecmo Holdings",
+   "Tecmo"
+  ],
+  "publishers": [
+   "Tecmo",
+   "Ubisoft",
+   "Xbox Game Studios"
+  ],
+  "genres": [
+   "survival horror"
+  ],
+  "series": [
+   "Fatal Frame"
+  ],
+  "wikipedia": "Fatal Frame II: Crimson Butterfly",
+  "igdb": "fatal-frame-ii-crimson-butterfly",
+  "mobygames": "fatal-frame-ii-crimson-butterfly",
+  "cover": {
+   "igdbImage": "co1ov0",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2290448": {
   "title": "Tekken 5: Dark Resurrection",
   "year": 2006,
@@ -13905,7 +14095,7 @@
   ],
   "wikipedia": "Fatal Frame (video game)",
   "igdb": "fatal-frame",
-  "mobygames": "fatal-frame_",
+  "mobygames": "fatal-frame",
   "cover": {
    "igdbImage": "co9jki",
    "width": 400,
@@ -14114,7 +14304,7 @@
   },
   "wikipedia": "Marvel: Ultimate Alliance",
   "igdb": "marvel-ultimate-alliance",
-  "mobygames": "marvel-ultimate-alliance_",
+  "mobygames": "marvel-ultimate-alliance",
   "cover": {
    "igdbImage": "co2idz",
    "width": 400,
@@ -14189,7 +14379,7 @@
   ],
   "wikipedia": "Skylanders: Spyro's Adventure",
   "igdb": "skylanders-spyro-s-adventure",
-  "mobygames": "skylanders-spyros-adventure_",
+  "mobygames": "skylanders-spyros-adventure",
   "cover": {
    "igdbImage": "co1ysn",
    "width": 400,
@@ -14671,7 +14861,7 @@
   ],
   "wikipedia": "Army of Two: The 40th Day",
   "igdb": "army-of-two-the-40th-day",
-  "mobygames": "army-of-two-the-40th-day",
+  "mobygames": "army-of-two-the-40th-day_",
   "cover": {
    "igdbImage": "co2n8d",
    "width": 400,
@@ -15937,6 +16127,31 @@
    "height": 533
   }
  },
+ "Q2601242": {
+  "title": "Pokémon Rumble",
+  "year": 2009,
+  "released": "2009-06-16",
+  "developers": [
+   "Ambrella"
+  ],
+  "publishers": [
+   "Nintendo"
+  ],
+  "genres": [
+   "action role-playing game"
+  ],
+  "series": [
+   "Pokémon Rumble series"
+  ],
+  "wikipedia": "Pokémon Rumble",
+  "igdb": "pokemon-rumble",
+  "mobygames": "pokmon-rumble",
+  "cover": {
+   "igdbImage": "co2gze",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2601461": {
   "title": "Fight Night Round 3",
   "year": 2006,
@@ -16217,10 +16432,10 @@
    "steam": "1842988"
   },
   "wikipedia": "Street Fighter Alpha 3",
-  "igdb": "street-fighter-alpha-3--1",
+  "igdb": "street-fighter-alpha-3",
   "mobygames": "street-fighter-alpha-3",
   "cover": {
-   "igdbImage": "co6akr",
+   "igdbImage": "co6auw",
    "width": 400,
    "height": 533
   }
@@ -17580,6 +17795,30 @@
   "mobygames": "brute-force",
   "cover": {
    "igdbImage": "co7jtu",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q2940420": {
+  "title": "Cars Race-O-Rama",
+  "year": 2009,
+  "released": "2009-10-12",
+  "developers": [
+   "Incinerator Studios"
+  ],
+  "publishers": [
+   "THQ"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [
+   "Cars"
+  ],
+  "wikipedia": "Cars Race-O-Rama",
+  "igdb": "cars-race-o-rama",
+  "cover": {
+   "igdbImage": "co2e6s",
    "width": 400,
    "height": 533
   }
@@ -19929,6 +20168,29 @@
   "mobygames": "dead-space_",
   "cover": {
    "igdbImage": "coddgx",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q4038731": {
+  "title": "Fighting Vipers",
+  "year": 1996,
+  "released": "1996-11-30",
+  "developers": [
+   "Sega AM2"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "fighting game"
+  ],
+  "series": [],
+  "wikipedia": "Fighting Vipers",
+  "igdb": "fighting-vipers",
+  "mobygames": "fighting-vipers",
+  "cover": {
+   "igdbImage": "co407w",
    "width": 400,
    "height": 533
   }
@@ -22552,10 +22814,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker",
+  "igdb": "captain-toad-treasure-tracker--2",
   "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co213z",
+   "igdbImage": "co6c65",
    "width": 400,
    "height": 533
   }
@@ -22667,10 +22929,10 @@
    "msstore": "9n5253j559lr"
   },
   "wikipedia": "Five Nights at Freddy's (video game)",
-  "igdb": "five-nights-at-freddys--1",
+  "igdb": "five-nights-at-freddys",
   "mobygames": "five-nights-at-freddys",
   "cover": {
-   "igdbImage": "co8het",
+   "igdbImage": "co8efb",
    "width": 400,
    "height": 533
   }
@@ -25591,6 +25853,29 @@
    "height": 533
   }
  },
+ "Q121368251": {
+  "title": "Persona 3 FES",
+  "year": 2007,
+  "released": "2007-04-19",
+  "developers": [
+   "Atlus"
+  ],
+  "publishers": [],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [
+   "Persona"
+  ],
+  "wikipedia": "Persona 3 FES",
+  "igdb": "persona-3-fes",
+  "mobygames": "shin-megami-tensei-persona-3-fes",
+  "cover": {
+   "igdbImage": "co6j8n",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q121450258": {
   "title": "NHL 24",
   "year": 2023,
@@ -25652,6 +25937,32 @@
   "series": [
    "Sengoku Basara"
   ]
+ },
+ "Q123039489": {
+  "title": "Bully: Scholarship Edition",
+  "developers": [
+   "Rockstar New England",
+   "Rockstar Toronto",
+   "Rockstar Vancouver"
+  ],
+  "publishers": [
+   "Rockstar Games",
+   "Take-Two Interactive"
+  ],
+  "genres": [],
+  "series": [
+   "Bully"
+  ],
+  "stores": {
+   "msstore": "c3wx803zx8sd"
+  },
+  "igdb": "bully-scholarship-edition",
+  "mobygames": "bully-scholarship-edition",
+  "cover": {
+   "igdbImage": "co2gvl",
+   "width": 400,
+   "height": 533
+  }
  },
  "Q123335605": {
   "title": "Diablo III: Eternal Collection",
@@ -26063,6 +26374,30 @@
   "igdb": "donkey-kong-bananza",
   "cover": {
    "igdbImage": "cobd1q",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q133807542": {
+  "title": "Fast Fusion",
+  "year": 2025,
+  "released": "2025-06-05",
+  "developers": [
+   "Shin'en Multimedia"
+  ],
+  "publishers": [
+   "Shin'en Multimedia"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [
+   "Fast"
+  ],
+  "wikipedia": "Fast Fusion",
+  "igdb": "fast-fusion",
+  "cover": {
+   "igdbImage": "cobaub",
    "width": 400,
    "height": 533
   }
