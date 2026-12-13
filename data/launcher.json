@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:51:35.443Z",
+ "generatedAt": "2026-12-13T04:41:32.793Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -1972,9 +1972,8 @@
   },
   "iCosiSenpai/age-of-decomp": {
    "id": "age-of-decomp",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-19"
+   "easy": false,
+   "own": false
   },
   "Ieatzcrayonz/MarioTennisRecomp": {
    "id": "mariotennisrecomp",
@@ -2134,6 +2133,12 @@
    "id": "stuntracefx",
    "easy": false,
    "own": false
+  },
+  "jeremybris/I-Ninja-Recompiled": {
+   "id": "i-ninja-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "jeremybris/JadeEmpire-Recompiled": {
    "id": "jadeempire-recompiled",
@@ -2442,8 +2447,9 @@
   },
   "koenhendriks/SSX3-recomp": {
    "id": "ssx3-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
   },
   "KraftMacAndChee/Mercenaries-Recompiled": {
    "id": "mercenaries-recompiled",
@@ -2688,6 +2694,12 @@
    "id": "evolutionrecomp",
    "easy": false,
    "own": false
+  },
+  "marlonmikami/eppc": {
+   "id": "eppc",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-12"
   },
   "masterspike52/reDAHM": {
    "id": "redahm",
@@ -2942,6 +2954,12 @@
   },
   "miroslavdanutalexandru-alt/Resistance2Port": {
    "id": "resistance2port",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-11"
+  },
+  "miroslavdanutalexandru-alt/Resistance3Port": {
+   "id": "resistance3port",
    "easy": true,
    "own": true,
    "since": "2026-11-11"

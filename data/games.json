@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion",
+  "mobygames": "elder-scrolls-iv-oblivion_",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -594,10 +594,10 @@
    "msstore": "9n0rphxhhm4t"
   },
   "wikipedia": "Star Wars: The Clone Wars (video game)",
-  "igdb": "star-wars-the-clone-wars",
+  "igdb": "star-wars-the-clone-wars--1",
   "mobygames": "star-wars-the-clone-wars",
   "cover": {
-   "igdbImage": "co1p1l",
+   "igdbImage": "co74k0",
    "width": 400,
    "height": 533
   }
@@ -1509,7 +1509,7 @@
   },
   "wikipedia": "Assassin's Creed II",
   "igdb": "assassin-s-creed-ii",
-  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities-secret-lo",
+  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities",
   "cover": {
    "igdbImage": "co1rcf",
    "width": 400,
@@ -1590,7 +1590,7 @@
   ],
   "wikipedia": "Need for Speed: Carbon",
   "igdb": "need-for-speed-carbon",
-  "mobygames": "need-for-speed-carbon-collectors-edition",
+  "mobygames": "need-for-speed-carbon",
   "cover": {
    "igdbImage": "co209k",
    "width": 400,
@@ -1860,7 +1860,7 @@
   },
   "wikipedia": "Portal 2",
   "igdb": "portal-2",
-  "mobygames": "portal-2",
+  "mobygames": "portal-2-sixense-motionpack",
   "cover": {
    "igdbImage": "co1rs4",
    "width": 400,
@@ -1996,7 +1996,7 @@
   },
   "wikipedia": "Batman: Arkham City",
   "igdb": "batman-arkham-city",
-  "mobygames": "batman-arkham-city-collectors-edition",
+  "mobygames": "batman-arkham-city-game-of-the-year-edition",
   "cover": {
    "igdbImage": "co1voh",
    "width": 400,
@@ -2080,7 +2080,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-special-edition",
+  "mobygames": "call-of-duty-3-special-edition_",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2348,10 +2348,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co3vzn",
+   "igdbImage": "co5x34",
    "width": 400,
    "height": 533
   }
@@ -4070,10 +4070,10 @@
   ],
   "series": [],
   "wikipedia": "Donald Duck: Goin' Quackers",
-  "igdb": "disneys-donald-duck-goin-quackers--1",
+  "igdb": "disneys-donald-duck-goin-quackers",
   "mobygames": "disneys-donald-duck-goin-quackers",
   "cover": {
-   "igdbImage": "co434q",
+   "igdbImage": "co31a1",
    "width": 400,
    "height": 533
   }
@@ -4585,7 +4585,7 @@
   ],
   "wikipedia": "Harry Potter and the Chamber of Secrets (video game)",
   "igdb": "harry-potter-and-the-chamber-of-secrets",
-  "mobygames": "harry-potter-and-the-chamber-of-secrets",
+  "mobygames": "harry-potter-and-the-chamber-of-secrets_",
   "cover": {
    "igdbImage": "co20dl",
    "width": 400,
@@ -6422,7 +6422,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
+  "mobygames": "borderlands-2_",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -6506,7 +6506,7 @@
   },
   "wikipedia": "The Witcher 2: Assassins of Kings",
   "igdb": "the-witcher-2-assassins-of-kings",
-  "mobygames": "witcher-2-assassins-of-kings",
+  "mobygames": "witcher-2-assassins-of-kings-enhanced-edition",
   "cover": {
    "igdbImage": "co1wy4",
    "width": 400,
@@ -8419,10 +8419,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire-special-edition",
+  "igdb": "jade-empire",
   "mobygames": "jade-empire",
   "cover": {
-   "igdbImage": "co21x0",
+   "igdbImage": "co21x1",
    "width": 400,
    "height": 533
   }
@@ -8519,7 +8519,7 @@
   "series": [],
   "wikipedia": "Resident Evil: The Darkside Chronicles",
   "igdb": "resident-evil-the-darkside-chronicles",
-  "mobygames": "resident-evil-the-darkside-chronicles",
+  "mobygames": "biohazard-the-darkside-chronicles-collectors-package",
   "cover": {
    "igdbImage": "co2wmx",
    "width": 400,
@@ -11800,7 +11800,7 @@
   },
   "wikipedia": "Crimsonland",
   "igdb": "crimsonland",
-  "mobygames": "crimsonland",
+  "mobygames": "crimsonland_",
   "cover": {
    "igdbImage": "cod4wc",
    "width": 400,
@@ -12591,7 +12591,7 @@
   },
   "wikipedia": "Prototype 2",
   "igdb": "prototype-2",
-  "mobygames": "prototype-2",
+  "mobygames": "prototype-2-colossal-mayhem-pack",
   "cover": {
    "igdbImage": "co20jt",
    "width": 400,
@@ -13905,7 +13905,7 @@
   ],
   "wikipedia": "Fatal Frame (video game)",
   "igdb": "fatal-frame",
-  "mobygames": "fatal-frame",
+  "mobygames": "fatal-frame_",
   "cover": {
    "igdbImage": "co9jki",
    "width": 400,
@@ -14114,7 +14114,7 @@
   },
   "wikipedia": "Marvel: Ultimate Alliance",
   "igdb": "marvel-ultimate-alliance",
-  "mobygames": "marvel-ultimate-alliance",
+  "mobygames": "marvel-ultimate-alliance_",
   "cover": {
    "igdbImage": "co2idz",
    "width": 400,
@@ -14189,7 +14189,7 @@
   ],
   "wikipedia": "Skylanders: Spyro's Adventure",
   "igdb": "skylanders-spyro-s-adventure",
-  "mobygames": "skylanders-spyros-adventure",
+  "mobygames": "skylanders-spyros-adventure_",
   "cover": {
    "igdbImage": "co1ysn",
    "width": 400,
@@ -16217,10 +16217,10 @@
    "steam": "1842988"
   },
   "wikipedia": "Street Fighter Alpha 3",
-  "igdb": "street-fighter-alpha-3",
+  "igdb": "street-fighter-alpha-3--1",
   "mobygames": "street-fighter-alpha-3",
   "cover": {
-   "igdbImage": "co6auw",
+   "igdbImage": "co6akr",
    "width": 400,
    "height": 533
   }
@@ -22112,7 +22112,7 @@
   ],
   "wikipedia": "Drakengard 3",
   "igdb": "drakengard-3",
-  "mobygames": "drakengard-3-collectors-edition",
+  "mobygames": "drakengard-3",
   "cover": {
    "igdbImage": "coccwj",
    "width": 400,
@@ -22552,10 +22552,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker--1",
+  "igdb": "captain-toad-treasure-tracker",
   "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co9v2d",
+   "igdbImage": "co213z",
    "width": 400,
    "height": 533
   }
@@ -22667,10 +22667,10 @@
    "msstore": "9n5253j559lr"
   },
   "wikipedia": "Five Nights at Freddy's (video game)",
-  "igdb": "five-nights-at-freddys",
+  "igdb": "five-nights-at-freddys--1",
   "mobygames": "five-nights-at-freddys",
   "cover": {
-   "igdbImage": "co8efb",
+   "igdbImage": "co8het",
    "width": 400,
    "height": 533
   }
@@ -23033,7 +23033,7 @@
   },
   "wikipedia": "Nier: Automata",
   "igdb": "nier-automata",
-  "mobygames": "nier-automata-black-box-edition",
+  "mobygames": "nier-automata",
   "cover": {
    "igdbImage": "co5pcj",
    "width": 400,
