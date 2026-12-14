@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:08:17.683Z",
+ "generatedAt": "2026-12-14T14:19:21.979Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -616,8 +616,9 @@
   },
   "Buguinha0202/SuperstarsRecomp": {
    "id": "superstarsrecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-14"
   },
   "Buyukcaglar/NFS3": {
    "id": "nfs3",
@@ -2188,9 +2189,8 @@
   },
   "jeremybris/I-Ninja-Recompiled": {
    "id": "i-ninja-recompiled",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-12"
+   "easy": false,
+   "own": false
   },
   "jeremybris/JadeEmpire-Recompiled": {
    "id": "jadeempire-recompiled",
@@ -2616,8 +2616,9 @@
   },
   "LLCOOLT/paper-cut": {
    "id": "paper-cut",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-14"
   },
   "LomoXSoft/AfroSamuraiRecomp": {
    "id": "afrosamurairecomp",
@@ -3582,8 +3583,9 @@
   },
   "ogdanimal/FFDimensions-Recomp": {
    "id": "ffdimensions-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-14"
   },
   "ogdanimal/HybridHeaven-Recomp": {
    "id": "hybridheaven-recomp",
@@ -3848,7 +3850,7 @@
   "portingpete/Saros-Recomp": {
    "id": "saros-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "portingpete/The-Darkness-Recomp": {
    "id": "the-darkness-recomp",
@@ -3952,8 +3954,9 @@
   },
   "Qilin1066/RidgeRacer7--QilinRecomp": {
    "id": "ridgeracer7-qilinrecomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-14"
   },
   "qnfn/Driveclub-Port": {
    "id": "driveclub-port",
