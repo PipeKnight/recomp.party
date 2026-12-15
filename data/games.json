@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion",
+  "mobygames": "elder-scrolls-iv-oblivion_",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -2080,7 +2080,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3",
+  "mobygames": "call-of-duty-3-special-edition",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2348,10 +2348,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co5x34",
+   "igdbImage": "co3vzn",
    "width": 400,
    "height": 533
   }
@@ -4809,10 +4809,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess",
+  "igdb": "the-legend-of-zelda-twilight-princess--1",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3mtv",
+   "igdbImage": "co3w1h",
    "width": 400,
    "height": 533
   }
@@ -6484,7 +6484,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2-ultimate-edition",
+  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -8506,7 +8506,7 @@
   },
   "wikipedia": "Jade Empire",
   "igdb": "jade-empire",
-  "mobygames": "jade-empire-limited-edition",
+  "mobygames": "jade-empire",
   "cover": {
    "igdbImage": "co21x1",
    "width": 400,
@@ -8765,10 +8765,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition-directors-cut",
+  "igdb": "deadly-premonition",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cob3oz",
+   "igdbImage": "cobmod",
    "width": 400,
    "height": 533
   }
@@ -14644,6 +14644,29 @@
    "height": 533
   }
  },
+ "Q2408233": {
+  "title": "OutRun Online Arcade",
+  "year": 2009,
+  "released": "2009-04-15",
+  "developers": [
+   "Sumo Digital"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [],
+  "wikipedia": "OutRun Online Arcade",
+  "igdb": "outrun-online-arcade",
+  "mobygames": "outrun-online-arcade",
+  "cover": {
+   "igdbImage": "co7jwa",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2409688": {
   "title": "The House of the Dead III",
   "year": 2002,
@@ -16333,6 +16356,29 @@
    "height": 533
   }
  },
+ "Q2615859": {
+  "title": "Conan",
+  "year": 2007,
+  "released": "2007-09-28",
+  "developers": [
+   "nStigate Games"
+  ],
+  "publishers": [
+   "THQ"
+  ],
+  "genres": [
+   "action-adventure game"
+  ],
+  "series": [],
+  "wikipedia": "Conan (2007 video game)",
+  "igdb": "conan--1",
+  "mobygames": "conan_",
+  "cover": {
+   "igdbImage": "co2wbu",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2620589": {
   "title": "Juiced 2: Hot Import Nights",
   "year": 2007,
@@ -17377,6 +17423,29 @@
   "mobygames": "stuntman",
   "cover": {
    "igdbImage": "co2f00",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q2741554": {
+  "title": "Time Crisis 4",
+  "year": 2006,
+  "released": "2006-06-20",
+  "developers": [
+   "Nex Entertainment"
+  ],
+  "publishers": [
+   "Bandai Namco Entertainment"
+  ],
+  "genres": [
+   "shoot 'em up"
+  ],
+  "series": [],
+  "wikipedia": "Time Crisis 4",
+  "igdb": "time-crisis-4",
+  "mobygames": "time-crisis-4",
+  "cover": {
+   "igdbImage": "co2ov1",
    "width": 400,
    "height": 533
   }
@@ -22814,10 +22883,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker--1",
+  "igdb": "captain-toad-treasure-tracker",
   "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co9v2d",
+   "igdbImage": "co213z",
    "width": 400,
    "height": 533
   }
@@ -23266,6 +23335,39 @@
   "mobygames": "13-sentinels-aegis-rim",
   "cover": {
    "igdbImage": "co2uls",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q21076316": {
+  "title": "Shin Megami Tensei IV: Apocalypse",
+  "year": 2016,
+  "released": "2016-02-10",
+  "developers": [
+   "Atlus"
+  ],
+  "publishers": [
+   "Atlus",
+   "Deep Silver"
+  ],
+  "genres": [
+   "cyberpunk video game",
+   "post-apocalyptic video game",
+   "role-playing video game",
+   "science fiction video game",
+   "turn-based Japanese role-playing game"
+  ],
+  "series": [
+   "Megami Tensei"
+  ],
+  "stores": {
+   "eshop": "shin-megami-tensei-iv-apocalypse-3ds"
+  },
+  "wikipedia": "Shin Megami Tensei IV: Apocalypse",
+  "igdb": "shin-megami-tensei-iv-apocalypse",
+  "mobygames": "shin-megami-tensei-iv-apocalypse",
+  "cover": {
+   "igdbImage": "co2ufc",
    "width": 400,
    "height": 533
   }

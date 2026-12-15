@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:19:21.979Z",
+ "generatedAt": "2026-12-15T10:21:01.604Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -40,6 +40,12 @@
    "id": "skate3recomp-2",
    "easy": false,
    "own": false
+  },
+  "760hdz-creator/Project-Nexus": {
+   "id": "project-nexus",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-26"
   },
   "8bitninja64/HangtimeRecomp": {
    "id": "hangtimerecomp",
@@ -382,11 +388,6 @@
    "own": true,
    "since": "2026-12-03"
   },
-  "Atlantean98/Alien-Trilogy-Remastered": {
-   "id": "alien-trilogy-remastered",
-   "easy": false,
-   "own": false
-  },
   "Awakenchan/LanternEngine": {
    "id": "lanternengine",
    "easy": false,
@@ -673,6 +674,12 @@
    "easy": true,
    "own": true,
    "since": "2026-12-05"
+  },
+  "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp": {
+   "id": "outrun-online-arcade-xbla-pc-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-13"
   },
   "CaiusCodes/Perfect-Dark-XBLA-PC-Recomp": {
    "id": "perfect-dark-xbla-pc-recomp",
@@ -2377,6 +2384,12 @@
    "easy": false,
    "own": false
   },
+  "K1ngst0m/Dagda": {
+   "id": "dagda",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-13"
+  },
   "KaikoClanworth1/buffy-chaos-bleeds-pc": {
    "id": "buffy-chaos-bleeds-pc",
    "easy": false,
@@ -2900,6 +2913,11 @@
    "own": true,
    "since": "2026-12-02"
   },
+  "Mcm190/FZFr": {
+   "id": "fzfr",
+   "easy": false,
+   "own": false
+  },
   "mdomangue26/The-Bigs-2-Recompiled": {
    "id": "the-bigs-2-recompiled",
    "easy": false,
@@ -3038,8 +3056,9 @@
   },
   "mkalkhoven-po/nfs-carbon-ce-recomp": {
    "id": "nfs-carbon-ce-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-15"
   },
   "MnkyArts/ProjectAvalanche": {
    "id": "projectavalanche",
@@ -4088,6 +4107,11 @@
   },
   "recomp-code/street-recomp-v3": {
    "id": "street-recomp-v3",
+   "easy": false,
+   "own": false
+  },
+  "RecompTeam/DisruptorRecomp": {
+   "id": "disruptorrecomp",
    "easy": false,
    "own": false
   },
