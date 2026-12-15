@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion_",
+  "mobygames": "elder-scrolls-iv-oblivion",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -1452,7 +1452,7 @@
   },
   "wikipedia": "Call of Duty: World at War",
   "igdb": "call-of-duty-world-at-war",
-  "mobygames": "call-of-duty-world-at-war",
+  "mobygames": "call-of-duty-world-at-war-limited-collectors-edition",
   "cover": {
    "igdbImage": "co1wl8",
    "width": 400,
@@ -2080,7 +2080,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-special-edition",
+  "mobygames": "call-of-duty-3-special-edition_",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2348,10 +2348,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co3vzn",
+   "igdbImage": "co5x34",
    "width": 400,
    "height": 533
   }
@@ -2718,10 +2718,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co2cjq",
+   "igdbImage": "co20of",
    "width": 400,
    "height": 533
   }
@@ -3161,7 +3161,7 @@
   },
   "wikipedia": "New Super Mario Bros. 2",
   "igdb": "new-super-mario-bros-2",
-  "mobygames": "new-super-mario-bros-2",
+  "mobygames": "new-super-mario-bros-2-coin-challenge-pack-a",
   "cover": {
    "igdbImage": "cobaah",
    "width": 400,
@@ -4809,10 +4809,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess--1",
+  "igdb": "the-legend-of-zelda-twilight-princess",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3w1h",
+   "igdbImage": "co3mtv",
    "width": 400,
    "height": 533
   }
@@ -6484,7 +6484,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
+  "mobygames": "borderlands-2",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -8505,10 +8505,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire",
-  "mobygames": "jade-empire",
+  "igdb": "jade-empire-special-edition",
+  "mobygames": "jade-empire-limited-edition",
   "cover": {
-   "igdbImage": "co21x1",
+   "igdbImage": "co21x0",
    "width": 400,
    "height": 533
   }
@@ -8765,10 +8765,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition",
+  "igdb": "deadly-premonition-directors-cut",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cobmod",
+   "igdbImage": "cob3oz",
    "width": 400,
    "height": 533
   }
@@ -14353,10 +14353,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Two Towers (video game)",
-  "igdb": "the-lord-of-the-rings-the-two-towers",
+  "igdb": "the-lord-of-the-rings-the-two-towers--1",
   "mobygames": "lord-of-the-rings-the-two-towers",
   "cover": {
-   "igdbImage": "cod74h",
+   "igdbImage": "co437y",
    "width": 400,
    "height": 533
   }
@@ -15646,10 +15646,10 @@
   ],
   "series": [],
   "wikipedia": "Spider-Man (2002 video game)",
-  "igdb": "spider-man--1",
+  "igdb": "spider-man--14",
   "mobygames": "spider-man______",
   "cover": {
-   "igdbImage": "co1p17",
+   "igdbImage": "coarp7",
    "width": 400,
    "height": 533
   }
@@ -21746,10 +21746,10 @@
    "Tiger Woods PGA Tour"
   ],
   "wikipedia": "Tiger Woods PGA Tour 2004",
-  "igdb": "tiger-woods-pga-tour-2004",
+  "igdb": "tiger-woods-pga-tour-2004--1",
   "mobygames": "tiger-woods-pga-tour-2004",
   "cover": {
-   "igdbImage": "co97y4",
+   "igdbImage": "co97y3",
    "width": 400,
    "height": 533
   }
