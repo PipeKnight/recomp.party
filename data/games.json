@@ -1452,7 +1452,7 @@
   },
   "wikipedia": "Call of Duty: World at War",
   "igdb": "call-of-duty-world-at-war",
-  "mobygames": "call-of-duty-world-at-war-limited-collectors-edition",
+  "mobygames": "call-of-duty-world-at-war",
   "cover": {
    "igdbImage": "co1wl8",
    "width": 400,
@@ -1509,7 +1509,7 @@
   },
   "wikipedia": "Assassin's Creed II",
   "igdb": "assassin-s-creed-ii",
-  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities-secret-lo",
+  "mobygames": "assassins-creed-ii-special-film-edition",
   "cover": {
    "igdbImage": "co1rcf",
    "width": 400,
@@ -1590,7 +1590,7 @@
   ],
   "wikipedia": "Need for Speed: Carbon",
   "igdb": "need-for-speed-carbon",
-  "mobygames": "need-for-speed-carbon-collectors-edition",
+  "mobygames": "need-for-speed-carbon",
   "cover": {
    "igdbImage": "co209k",
    "width": 400,
@@ -1751,6 +1751,29 @@
   "mobygames": "need-for-speed-underground",
   "cover": {
    "igdbImage": "co209g",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q250989": {
+  "title": "TOCA Race Driver 3",
+  "year": 2006,
+  "released": "2006-02-22",
+  "developers": [
+   "Codemasters"
+  ],
+  "publishers": [
+   "Codemasters"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [],
+  "wikipedia": "TOCA Race Driver 3",
+  "igdb": "toca-race-driver-3",
+  "mobygames": "toca-race-driver-3",
+  "cover": {
+   "igdbImage": "co2dql",
    "width": 400,
    "height": 533
   }
@@ -2718,10 +2741,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co20of",
+   "igdbImage": "co2cjq",
    "width": 400,
    "height": 533
   }
@@ -4641,7 +4664,7 @@
   ],
   "wikipedia": "Need for Speed: Underground 2",
   "igdb": "need-for-speed-underground-2",
-  "mobygames": "need-for-speed-underground-2_",
+  "mobygames": "need-for-speed-underground-2",
   "cover": {
    "igdbImage": "co209h",
    "width": 400,
@@ -4809,10 +4832,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess--1",
+  "igdb": "the-legend-of-zelda-twilight-princess",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3w1h",
+   "igdbImage": "co3mtv",
    "width": 400,
    "height": 533
   }
@@ -4971,10 +4994,10 @@
    "Harry Potter"
   ],
   "wikipedia": "Harry Potter and the Prisoner of Azkaban (video game)",
-  "igdb": "harry-potter-and-the-prisoner-of-azkaban--2",
+  "igdb": "harry-potter-and-the-prisoner-of-azkaban",
   "mobygames": "harry-potter-and-the-prisoner-of-azkaban",
   "cover": {
-   "igdbImage": "co3rbs",
+   "igdbImage": "co20dp",
    "width": 400,
    "height": 533
   }
@@ -5111,6 +5134,34 @@
   "mobygames": "vs-duck-hunt",
   "cover": {
    "igdbImage": "co42pf",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q765954": {
+  "title": "Raw Danger!",
+  "year": 2006,
+  "released": "2006-03-30",
+  "developers": [
+   "Irem"
+  ],
+  "publishers": [
+   "505 Games",
+   "Agetec",
+   "Granzella",
+   "Irem"
+  ],
+  "genres": [
+   "action-adventure game"
+  ],
+  "series": [
+   "Disaster Report"
+  ],
+  "wikipedia": "Raw Danger!",
+  "igdb": "raw-danger",
+  "mobygames": "raw-danger",
+  "cover": {
+   "igdbImage": "co3ri4",
    "width": 400,
    "height": 533
   }
@@ -5252,7 +5303,7 @@
   "series": [],
   "wikipedia": "Gran Turismo 5",
   "igdb": "gran-turismo-5",
-  "mobygames": "gran-turismo-5-collectors-edition",
+  "mobygames": "gran-turismo-5",
   "cover": {
    "igdbImage": "co20bm",
    "width": 400,
@@ -6026,7 +6077,7 @@
   ],
   "wikipedia": "The Legend of Zelda: The Wind Waker",
   "igdb": "the-legend-of-zelda-the-wind-waker",
-  "mobygames": "legend-of-zelda-the-wind-waker-limited-edition",
+  "mobygames": "legend-of-zelda-the-wind-waker",
   "cover": {
    "igdbImage": "co3ohz",
    "width": 400,
@@ -6484,7 +6535,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2",
+  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -8027,6 +8078,31 @@
    "height": 533
   }
  },
+ "Q1073511": {
+  "title": "Tekken 4",
+  "year": 2002,
+  "released": "2002-03-28",
+  "developers": [
+   "Namco"
+  ],
+  "publishers": [
+   "Namco"
+  ],
+  "genres": [
+   "3D fighting game"
+  ],
+  "series": [
+   "Tekken"
+  ],
+  "wikipedia": "Tekken 4",
+  "igdb": "tekken-4",
+  "mobygames": "tekken-4",
+  "cover": {
+   "igdbImage": "cobofe",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q1075255": {
   "title": "Paper Mario: The Thousand-Year Door",
   "year": 2004,
@@ -8506,7 +8582,7 @@
   },
   "wikipedia": "Jade Empire",
   "igdb": "jade-empire-special-edition",
-  "mobygames": "jade-empire",
+  "mobygames": "jade-empire-limited-edition",
   "cover": {
    "igdbImage": "co21x0",
    "width": 400,
@@ -8558,10 +8634,10 @@
    "msstore": "c098fgnmts8f"
   },
   "wikipedia": "Sonic Unleashed",
-  "igdb": "sonic-unleashed",
+  "igdb": "sonic-unleashed--2",
   "mobygames": "sonic-unleashed",
   "cover": {
-   "igdbImage": "co2v6p",
+   "igdbImage": "cocsg8",
    "width": 400,
    "height": 533
   }
@@ -8765,10 +8841,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition-directors-cut",
+  "igdb": "deadly-premonition",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cob3oz",
+   "igdbImage": "cobmod",
    "width": 400,
    "height": 533
   }
@@ -10070,7 +10146,7 @@
   },
   "wikipedia": "Final Fantasy XIII-2",
   "igdb": "final-fantasy-xiii-2",
-  "mobygames": "final-fantasy-xiii-2-noels-weapon-muramasa",
+  "mobygames": "final-fantasy-xiii-2",
   "cover": {
    "igdbImage": "co1tr9",
    "width": 400,
@@ -10459,7 +10535,7 @@
   },
   "wikipedia": "Ghostbusters: The Video Game",
   "igdb": "ghostbusters-the-video-game",
-  "mobygames": "ghostbusters-the-video-game-amazoncom-slimer-edition",
+  "mobygames": "ghostbusters-the-video-game",
   "cover": {
    "igdbImage": "co2q8p",
    "width": 400,
@@ -11270,7 +11346,7 @@
   ],
   "wikipedia": "Dead or Alive Xtreme Beach Volleyball",
   "igdb": "dead-or-alive-xtreme-beach-volleyball",
-  "mobygames": "dead-or-alive-xtreme-beach-volleyball",
+  "mobygames": "dead-or-alive-xtreme-beach-volleyball_",
   "cover": {
    "igdbImage": "co8mdk",
    "width": 400,
@@ -13226,6 +13302,29 @@
    "height": 533
   }
  },
+ "Q2221106": {
+  "title": "Legaia 2: Duel Saga",
+  "year": 2001,
+  "released": "2001-11-29",
+  "developers": [
+   "Fresh Games"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [],
+  "wikipedia": "Legaia 2: Duel Saga",
+  "igdb": "legaia-2-duel-saga",
+  "mobygames": "legaia-2-duel-saga",
+  "cover": {
+   "igdbImage": "co3tpi",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2221461": {
   "title": "Dragon Quest IX",
   "year": 2009,
@@ -13779,7 +13878,7 @@
   ],
   "wikipedia": "Madden NFL 08",
   "igdb": "madden-nfl-08",
-  "mobygames": "madden-nfl-08",
+  "mobygames": "madden-nfl-08__",
   "cover": {
    "igdbImage": "co30ux",
    "width": 400,
@@ -14353,10 +14452,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Two Towers (video game)",
-  "igdb": "the-lord-of-the-rings-the-two-towers--1",
+  "igdb": "the-lord-of-the-rings-the-two-towers",
   "mobygames": "lord-of-the-rings-the-two-towers",
   "cover": {
-   "igdbImage": "co437y",
+   "igdbImage": "cod74h",
    "width": 400,
    "height": 533
   }
@@ -14809,7 +14908,7 @@
   },
   "wikipedia": "Castlevania: Rondo of Blood",
   "igdb": "castlevania-rondo-of-blood--2",
-  "mobygames": "akumajo-dracula-x-chi-no-rondo",
+  "mobygames": "castlevania-rondo-of-blood",
   "cover": {
    "igdbImage": "co20dk",
    "width": 400,
@@ -15646,10 +15745,10 @@
   ],
   "series": [],
   "wikipedia": "Spider-Man (2002 video game)",
-  "igdb": "spider-man--6",
+  "igdb": "spider-man--1",
   "mobygames": "spider-man______",
   "cover": {
-   "igdbImage": "co4t0p",
+   "igdbImage": "co1p17",
    "width": 400,
    "height": 533
   }
@@ -16478,10 +16577,10 @@
    "steam": "1842988"
   },
   "wikipedia": "Street Fighter Alpha 3",
-  "igdb": "street-fighter-alpha-3--2",
+  "igdb": "street-fighter-alpha-3",
   "mobygames": "street-fighter-alpha-3",
   "cover": {
-   "igdbImage": "co6aku",
+   "igdbImage": "co6auw",
    "width": 400,
    "height": 533
   }
@@ -19558,6 +19657,29 @@
    "height": 533
   }
  },
+ "Q3497762": {
+  "title": "Steambot Chronicles",
+  "year": 2005,
+  "released": "2005-06-30",
+  "developers": [
+   "Irem"
+  ],
+  "publishers": [
+   "Irem"
+  ],
+  "genres": [
+   "action-adventure game"
+  ],
+  "series": [],
+  "wikipedia": "Steambot Chronicles",
+  "igdb": "steambot-chronicles",
+  "mobygames": "steambot-chronicles",
+  "cover": {
+   "igdbImage": "co9jjj",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q3500246": {
   "title": "Street Fighter III: 2nd Impact",
   "year": 1997,
@@ -20094,7 +20216,7 @@
   },
   "wikipedia": "Shin Megami Tensei IV",
   "igdb": "shin-megami-tensei-iv",
-  "mobygames": "shin-megami-tensei-iv-limited-edition",
+  "mobygames": "shin-megami-tensei-iv",
   "cover": {
    "igdbImage": "co1n26",
    "width": 400,
@@ -25474,6 +25596,24 @@
   "igdb": "soulcalibur-ii-hd-online",
   "cover": {
    "igdbImage": "co1x6l",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q108219422": {
+  "title": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+  "year": 1992,
+  "released": "1992-07-24",
+  "developers": [],
+  "publishers": [],
+  "genres": [],
+  "series": [
+   "Teenage Mutant Ninja Turtles"
+  ],
+  "wikipedia": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+  "igdb": "teenage-mutant-ninja-turtles-iv-turtles-in-time",
+  "cover": {
+   "igdbImage": "co7ruz",
    "width": 400,
    "height": 533
   }

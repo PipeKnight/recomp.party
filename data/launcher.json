@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:50:45.954Z",
+ "generatedAt": "2026-12-16T10:21:03.949Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -1380,6 +1380,11 @@
    "easy": false,
    "own": false
   },
+  "emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp": {
+   "id": "tmnt-iv-turtles-in-time-pc-recomp",
+   "easy": false,
+   "own": false
+  },
   "emurphy04/LBPPC": {
    "id": "lbppc",
    "easy": false,
@@ -1707,6 +1712,12 @@
    "id": "edgeoftimerecomp",
    "easy": false,
    "own": false
+  },
+  "goodshepherd23/Baroque-PS1-Recompiled": {
+   "id": "baroque-ps1-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-20"
   },
   "goodshepherd23/Galerians-Recompiled": {
    "id": "galerians-recompiled",
@@ -2122,6 +2133,12 @@
    "id": "street-alpha-3-dreamcast-recomp",
    "easy": false,
    "own": false
+  },
+  "Isaaki87/Tekken4NativeRecomp": {
+   "id": "tekken4nativerecomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-10"
   },
   "ItalianKuze/port-ga-gotoku": {
    "id": "port-ga-gotoku",
@@ -3868,6 +3885,12 @@
    "easy": false,
    "own": false
   },
+  "PipeKnight/toca-race-driver-3": {
+   "id": "toca-race-driver-3",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-06"
+  },
   "pixelnorth/DreamstarRecomp": {
    "id": "dreamstarrecomp",
    "easy": true,
@@ -5132,6 +5155,12 @@
    "own": true,
    "since": "2026-12-09"
   },
+  "TheBozos/Steambot_Chronicles_Recomp": {
+   "id": "steambot-chronicles-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-15"
+  },
   "TheBozos/TLOTR_TTA_Recomp": {
    "id": "tlotr-tta-recomp",
    "easy": true,
@@ -5560,6 +5589,12 @@
    "id": "rugrats-search-for-reptar-recomp",
    "easy": false,
    "own": false
+  },
+  "WeAreTommyBruh/Mystics": {
+   "id": "mystics",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-07"
   },
   "weile10000/xc2-ns2-recomp": {
    "id": "xc2-ns2-recomp",
