@@ -110,7 +110,7 @@
   },
   "wikipedia": "Grand Theft Auto V",
   "igdb": "grand-theft-auto-v",
-  "mobygames": "grand-theft-auto-v-special-edition",
+  "mobygames": "grand-theft-auto-v",
   "cover": {
    "igdbImage": "co2lbd",
    "width": 400,
@@ -594,10 +594,10 @@
    "msstore": "9n0rphxhhm4t"
   },
   "wikipedia": "Star Wars: The Clone Wars (video game)",
-  "igdb": "star-wars-the-clone-wars--1",
+  "igdb": "star-wars-the-clone-wars",
   "mobygames": "star-wars-the-clone-wars",
   "cover": {
-   "igdbImage": "co74k0",
+   "igdbImage": "co1p1l",
    "width": 400,
    "height": 533
   }
@@ -1590,7 +1590,7 @@
   ],
   "wikipedia": "Need for Speed: Carbon",
   "igdb": "need-for-speed-carbon",
-  "mobygames": "need-for-speed-carbon",
+  "mobygames": "need-for-speed-carbon-collectors-edition",
   "cover": {
    "igdbImage": "co209k",
    "width": 400,
@@ -1826,7 +1826,7 @@
   },
   "wikipedia": "Resident Evil 4",
   "igdb": "resident-evil-4",
-  "mobygames": "resident-evil-4",
+  "mobygames": "resident-evil-4_",
   "cover": {
    "igdbImage": "co2wk8",
    "width": 400,
@@ -2103,7 +2103,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-gold-edition",
+  "mobygames": "call-of-duty-3-special-edition",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2371,10 +2371,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co3vzn",
+   "igdbImage": "co5x34",
    "width": 400,
    "height": 533
   }
@@ -2619,7 +2619,7 @@
   },
   "wikipedia": "Final Fantasy XIII",
   "igdb": "final-fantasy-xiii",
-  "mobygames": "final-fantasy-xiii-limited-collectors-edition",
+  "mobygames": "final-fantasy-xiii",
   "cover": {
    "igdbImage": "coboys",
    "width": 400,
@@ -4515,6 +4515,35 @@
    "height": 533
   }
  },
+ "Q714145": {
+  "title": "Inazuma Eleven",
+  "year": 2008,
+  "released": "2008-08-22",
+  "developers": [
+   "Level-5"
+  ],
+  "publishers": [
+   "Level-5"
+  ],
+  "genres": [
+   "association football video game",
+   "role-playing video game"
+  ],
+  "series": [
+   "Inazuma Eleven"
+  ],
+  "stores": {
+   "eshop": "inazuma-eleven-3ds"
+  },
+  "wikipedia": "Inazuma Eleven (video game)",
+  "igdb": "inazuma-eleven",
+  "mobygames": "inazuma-eleven",
+  "cover": {
+   "igdbImage": "co2ukm",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q715292": {
   "title": "Prince of Persia: The Sands of Time",
   "year": 2003,
@@ -4832,10 +4861,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess--1",
+  "igdb": "the-legend-of-zelda-twilight-princess",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3w1h",
+   "igdbImage": "co3mtv",
    "width": 400,
    "height": 533
   }
@@ -5511,7 +5540,7 @@
   },
   "wikipedia": "Bayonetta (video game)",
   "igdb": "bayonetta",
-  "mobygames": "bayonetta",
+  "mobygames": "bayonetta-climax-edition",
   "cover": {
    "igdbImage": "co8nf4",
    "width": 400,
@@ -5774,6 +5803,33 @@
   "mobygames": "god-of-war",
   "cover": {
    "igdbImage": "co3ddc",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q827160": {
+  "title": "Stonekeep",
+  "year": 1995,
+  "released": "1995-11-08",
+  "developers": [
+   "Interplay Entertainment"
+  ],
+  "publishers": [
+   "Interplay Entertainment"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [],
+  "stores": {
+   "steam": "613240",
+   "gog": "game/stonekeep"
+  },
+  "wikipedia": "Stonekeep",
+  "igdb": "stonekeep",
+  "mobygames": "stonekeep",
+  "cover": {
+   "igdbImage": "coaw8u",
    "width": 400,
    "height": 533
   }
@@ -6535,7 +6591,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2",
+  "mobygames": "borderlands-2_",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -6995,6 +7051,37 @@
   "mobygames": "guitar-hero-warriors-of-rock",
   "cover": {
    "igdbImage": "co1qhs",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q950846": {
+  "title": "Crusader: No Remorse",
+  "year": 1995,
+  "released": "1995-09",
+  "developers": [
+   "Origin Systems"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "genres": [
+   "action game",
+   "cyberpunk video game",
+   "science fiction video game"
+  ],
+  "series": [
+   "Crusader"
+  ],
+  "stores": {
+   "steam": "3066890",
+   "gog": "game/crusader_no_remorse"
+  },
+  "wikipedia": "Crusader: No Remorse",
+  "igdb": "crusader-no-remorse",
+  "mobygames": "crusader-no-remorse",
+  "cover": {
+   "igdbImage": "co28ff",
    "width": 400,
    "height": 533
   }
@@ -8449,7 +8536,7 @@
   ],
   "wikipedia": "Metroid Prime Hunters",
   "igdb": "metroid-prime-hunters",
-  "mobygames": "metroid-prime-hunters-first-hunt",
+  "mobygames": "metroid-prime-hunters",
   "cover": {
    "igdbImage": "co7j9t",
    "width": 400,
@@ -8472,7 +8559,7 @@
   "series": [],
   "wikipedia": "Scarface: The World Is Yours",
   "igdb": "scarface-the-world-is-yours",
-  "mobygames": "scarface-the-world-is-yours",
+  "mobygames": "scarface-the-world-is-yours-collectors-edition",
   "cover": {
    "igdbImage": "co1ozp",
    "width": 400,
@@ -8581,10 +8668,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire-special-edition",
+  "igdb": "jade-empire",
   "mobygames": "jade-empire",
   "cover": {
-   "igdbImage": "co21x0",
+   "igdbImage": "co21x1",
    "width": 400,
    "height": 533
   }
@@ -9898,6 +9985,31 @@
    "height": 533
   }
  },
+ "Q1341049": {
+  "title": "Need for Speed: Porsche Unleashed",
+  "year": 2000,
+  "released": "2000-02-29",
+  "developers": [
+   "Eden Games"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [
+   "Need for Speed"
+  ],
+  "wikipedia": "Need for Speed: Porsche Unleashed",
+  "igdb": "need-for-speed-porsche-unleashed",
+  "mobygames": "need-for-speed-porsche-unleashed",
+  "cover": {
+   "igdbImage": "co9bt7",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q1341921": {
   "title": "God of War: Chains of Olympus",
   "year": 2008,
@@ -10379,7 +10491,7 @@
   ],
   "wikipedia": "True Crime: New York City",
   "igdb": "true-crime-new-york-city",
-  "mobygames": "true-crime-new-york-city-collectors-edition",
+  "mobygames": "true-crime-new-york-city",
   "cover": {
    "igdbImage": "co8bpm",
    "width": 400,
@@ -11496,10 +11608,10 @@
   ],
   "series": [],
   "wikipedia": "Space Station Silicon Valley",
-  "igdb": "space-station-silicon-valley--1",
+  "igdb": "space-station-silicon-valley",
   "mobygames": "space-station-silicon-valley",
   "cover": {
-   "igdbImage": "co4b53",
+   "igdbImage": "co3woq",
    "width": 400,
    "height": 533
   }
@@ -12928,10 +13040,10 @@
   ],
   "series": [],
   "wikipedia": "Gauntlet Dark Legacy",
-  "igdb": "gauntlet-dark-legacy",
-  "mobygames": "gauntlet-dark-legacy",
+  "igdb": "gauntlet-dark-legacy--1",
+  "mobygames": "gauntlet-dark-legacy_",
   "cover": {
-   "igdbImage": "co3kry",
+   "igdbImage": "co7yjd",
    "width": 400,
    "height": 533
   }
@@ -14436,6 +14548,31 @@
    "height": 533
   }
  },
+ "Q2345230": {
+  "title": "Sonic Shuffle",
+  "year": 2000,
+  "released": "2000-11-14",
+  "developers": [
+   "Sonic Team"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "party video game"
+  ],
+  "series": [
+   "Sonic the Hedgehog"
+  ],
+  "wikipedia": "Sonic Shuffle",
+  "igdb": "sonic-shuffle",
+  "mobygames": "sonic-shuffle",
+  "cover": {
+   "igdbImage": "co1ztr",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2353071": {
   "title": "The Lord of the Rings: The Two Towers",
   "year": 2002,
@@ -14908,7 +15045,7 @@
   },
   "wikipedia": "Castlevania: Rondo of Blood",
   "igdb": "castlevania-rondo-of-blood--2",
-  "mobygames": "castlevania-rondo-of-blood",
+  "mobygames": "akumajo-dracula-x-chi-no-rondo",
   "cover": {
    "igdbImage": "co20dk",
    "width": 400,
@@ -14983,7 +15120,7 @@
   ],
   "wikipedia": "Army of Two: The 40th Day",
   "igdb": "army-of-two-the-40th-day",
-  "mobygames": "army-of-two-the-40th-day",
+  "mobygames": "army-of-two-the-40th-day_",
   "cover": {
    "igdbImage": "co2n8d",
    "width": 400,
@@ -15820,7 +15957,7 @@
   },
   "wikipedia": "Dead or Alive (video game)",
   "igdb": "dead-or-alive",
-  "mobygames": "dead-or-alive-limited-edition",
+  "mobygames": "dead-or-alive",
   "cover": {
    "igdbImage": "coablk",
    "width": 400,
@@ -16577,10 +16714,10 @@
    "steam": "1842988"
   },
   "wikipedia": "Street Fighter Alpha 3",
-  "igdb": "street-fighter-alpha-3--1",
+  "igdb": "street-fighter-alpha-3",
   "mobygames": "street-fighter-alpha-3",
   "cover": {
-   "igdbImage": "co6akr",
+   "igdbImage": "co6auw",
    "width": 400,
    "height": 533
   }
@@ -16832,7 +16969,7 @@
   "series": [],
   "wikipedia": "The House of the Dead 4",
   "igdb": "the-house-of-the-dead-4",
-  "mobygames": "house-of-the-dead-4",
+  "mobygames": "house-of-the-dead-4-special",
   "cover": {
    "igdbImage": "co2iti",
    "width": 400,
@@ -17626,6 +17763,32 @@
    "height": 533
   }
  },
+ "Q2748684": {
+  "title": "Sonic Advance 2",
+  "year": 2002,
+  "released": "2002-12-19",
+  "developers": [
+   "Dimps",
+   "Sonic Team"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "platform game"
+  ],
+  "series": [
+   "Sonic Advance"
+  ],
+  "wikipedia": "Sonic Advance 2",
+  "igdb": "sonic-advance-2",
+  "mobygames": "sonic-advance-2",
+  "cover": {
+   "igdbImage": "co1zv8",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2749298": {
   "title": "Baroque",
   "year": 1998,
@@ -17858,10 +18021,10 @@
    "Bloody Roar"
   ],
   "wikipedia": "Bloody Roar Extreme",
-  "igdb": "bloody-roar-extreme",
+  "igdb": "bloody-roar-primal-fury",
   "mobygames": "bloody-roar-primal-fury",
   "cover": {
-   "igdbImage": "co7xrq",
+   "igdbImage": "co4t49",
    "width": 400,
    "height": 533
   }
@@ -19059,7 +19222,7 @@
   ],
   "wikipedia": "Gears of War: Judgment",
   "igdb": "gears-of-war-judgment",
-  "mobygames": "gears-of-war-judgment",
+  "mobygames": "gears-of-war-judgment-limited-edition",
   "cover": {
    "igdbImage": "co2y2a",
    "width": 400,
@@ -20216,7 +20379,7 @@
   },
   "wikipedia": "Shin Megami Tensei IV",
   "igdb": "shin-megami-tensei-iv",
-  "mobygames": "shin-megami-tensei-iv",
+  "mobygames": "shin-megami-tensei-iv-limited-edition",
   "cover": {
    "igdbImage": "co1n26",
    "width": 400,
@@ -20911,6 +21074,37 @@
    "height": 533
   }
  },
+ "Q5190147": {
+  "title": "Crusader: No Regret",
+  "year": 1996,
+  "released": "1996-09-10",
+  "developers": [
+   "Origin Systems"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "genres": [
+   "action game",
+   "cyberpunk video game",
+   "science fiction video game"
+  ],
+  "series": [
+   "Crusader"
+  ],
+  "stores": {
+   "steam": "3066900",
+   "gog": "game/crusader_no_regret"
+  },
+  "wikipedia": "Crusader: No Regret",
+  "igdb": "crusader-no-regret",
+  "mobygames": "crusader-no-regret",
+  "cover": {
+   "igdbImage": "co2b3w",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q5222288": {
   "title": "Fuzion Frenzy",
   "year": 2001,
@@ -21438,6 +21632,30 @@
    "height": 533
   }
  },
+ "Q6314891": {
+  "title": "Jurassic: The Hunted",
+  "year": 2009,
+  "released": "2009-11-03",
+  "developers": [
+   "Cauldron"
+  ],
+  "publishers": [
+   "Activision"
+  ],
+  "genres": [
+   "first-person shooter",
+   "science fiction video game"
+  ],
+  "series": [],
+  "wikipedia": "Jurassic: The Hunted",
+  "igdb": "jurassic-the-hunted",
+  "mobygames": "jurassic-the-hunted",
+  "cover": {
+   "igdbImage": "co2zfy",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q6410942": {
   "title": "King's Field IV",
   "year": 2001,
@@ -21609,6 +21827,29 @@
   "mobygames": "miku-flick02",
   "cover": {
    "igdbImage": "co4omg",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q7112849": {
+  "title": "Outpost Kaloki X",
+  "year": 2004,
+  "released": "2004-09-18",
+  "developers": [
+   "NinjaBee"
+  ],
+  "publishers": [
+   "Xbox Game Studios"
+  ],
+  "genres": [
+   "city-building game"
+  ],
+  "series": [],
+  "wikipedia": "Outpost Kaloki",
+  "igdb": "outpost-kaloki-x",
+  "mobygames": "outpost-kaloki-x",
+  "cover": {
+   "igdbImage": "co4wnw",
    "width": 400,
    "height": 533
   }
@@ -21868,10 +22109,37 @@
    "Tiger Woods PGA Tour"
   ],
   "wikipedia": "Tiger Woods PGA Tour 2004",
-  "igdb": "tiger-woods-pga-tour-2004--2",
+  "igdb": "tiger-woods-pga-tour-2004",
   "mobygames": "tiger-woods-pga-tour-2004",
   "cover": {
-   "igdbImage": "co97xu",
+   "igdbImage": "co97y4",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q7812895": {
+  "title": "ToeJam & Earl III: Mission to Earth",
+  "year": 2002,
+  "released": "2002-10-23",
+  "developers": [
+   "ToeJam & Earl Productions"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "action game",
+   "action-adventure game",
+   "platform game"
+  ],
+  "series": [
+   "ToeJam & Earl"
+  ],
+  "wikipedia": "ToeJam & Earl III: Mission to Earth",
+  "igdb": "toejam-earl-iii-mission-to-earth",
+  "mobygames": "toejam-earl-iii-mission-to-earth",
+  "cover": {
+   "igdbImage": "co7u7r",
    "width": 400,
    "height": 533
   }
@@ -23005,10 +23273,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker--3",
-  "mobygames": "captain-toad-treasure-tracker-toad-amiibo-bundle",
+  "igdb": "captain-toad-treasure-tracker",
+  "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co6c6f",
+   "igdbImage": "co213z",
    "width": 400,
    "height": 533
   }

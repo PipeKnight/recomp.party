@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:15:43.055Z",
+ "generatedAt": "2026-12-16T21:51:20.652Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -736,6 +736,11 @@
   },
   "Cellenseres/SSSV_Recomp": {
    "id": "sssv-recomp",
+   "easy": false,
+   "own": false
+  },
+  "ch1ppyone/shuffle-recomp": {
+   "id": "shuffle-recomp",
    "easy": false,
    "own": false
   },
@@ -2771,6 +2776,11 @@
    "easy": false,
    "own": false
   },
+  "MADPRM/PRO17PORT": {
+   "id": "pro17port",
+   "easy": false,
+   "own": false
+  },
   "Madxbio97/SF-pc-port": {
    "id": "sf-pc-port",
    "easy": false,
@@ -3473,6 +3483,12 @@
    "own": true,
    "since": "2026-11-25"
   },
+  "NassCT/ie-recomp": {
+   "id": "ie-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-11"
+  },
   "nathanialf/ico-pc": {
    "id": "ico-pc",
    "easy": false,
@@ -3748,6 +3764,11 @@
    "easy": false,
    "own": false
   },
+  "orkosoftware/tje3-recomp": {
+   "id": "tje3-recomp",
+   "easy": false,
+   "own": false
+  },
   "OTPR26/Ocarina-ReTuned": {
    "id": "ocarina-retuned",
    "easy": false,
@@ -3917,6 +3938,12 @@
    "id": "planet-harriers-recompilation",
    "easy": false,
    "own": false
+  },
+  "PopSmokeThe2nd/jurassic-the-hunted-recompiled": {
+   "id": "jurassic-the-hunted-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-18"
   },
   "portingpete/Black-2006-Recomp": {
    "id": "black-2006-recomp",
@@ -5050,6 +5077,12 @@
    "id": "muppet-racemania-recompiled",
    "easy": false,
    "own": false
+  },
+  "TekRantGaming/outpost-kaloki-x-recompiled": {
+   "id": "outpost-kaloki-x-recompiled",
+   "easy": true,
+   "own": true,
+   "since": "2026-10-31"
   },
   "TekRantGaming/point-blank-recompiled": {
    "id": "point-blank-recompiled",
