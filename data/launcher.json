@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:12:46.034Z",
+ "generatedAt": "2026-12-16T08:50:45.954Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -770,8 +770,9 @@
   },
   "cheviman/tmnt-port": {
    "id": "tmnt-port",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-16"
   },
   "chrissotraidis/bluewake": {
    "id": "bluewake",
@@ -933,9 +934,8 @@
   },
   "dalves408/halo2-recomp": {
    "id": "halo2-recomp",
-   "easy": true,
-   "own": true,
-   "since": "2026-11-22"
+   "easy": false,
+   "own": false
   },
   "dalves408/mvsc2-recomp": {
    "id": "mvsc2-recomp",
@@ -986,6 +986,11 @@
   },
   "danisandoval/fukami": {
    "id": "fukami",
+   "easy": false,
+   "own": false
+  },
+  "danisandoval/Stratos": {
+   "id": "stratos",
    "easy": false,
    "own": false
   },
@@ -1448,6 +1453,11 @@
    "own": true,
    "since": "2026-12-11"
   },
+  "finalpantasy/everybodys-golf-ps4-pc-port": {
+   "id": "everybodys-golf-ps4-pc-port",
+   "easy": false,
+   "own": false
+  },
   "finalpantasy/new-pokemon-snap-recomp": {
    "id": "new-pokemon-snap-recomp",
    "easy": false,
@@ -1806,6 +1816,11 @@
    "easy": false,
    "own": false
   },
+  "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled": {
+   "id": "sonic-4-episode-1-definitive-edition-recompiled",
+   "easy": false,
+   "own": false
+  },
   "gustavomorinaga/project-vekta": {
    "id": "project-vekta",
    "easy": true,
@@ -1867,7 +1882,7 @@
   "Harold0777/eagle_five_recomp": {
    "id": "eagle-five-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "HarvestMoon64Recomp/HarvestMoon64Recomp": {
    "id": "harvestmoon64recomp",
@@ -2429,7 +2444,7 @@
   "kayliox/transformers-armada-recomp": {
    "id": "transformers-armada-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "keepvaibin/nebula": {
    "id": "nebula",
@@ -2624,6 +2639,11 @@
   },
   "LittleBitUA/DPRecomp": {
    "id": "dprecomp",
+   "easy": false,
+   "own": false
+  },
+  "Llamapixels/TenchuRFDRecomp": {
+   "id": "tenchurfdrecomp",
    "easy": false,
    "own": false
   },
@@ -3218,6 +3238,11 @@
    "easy": false,
    "own": false
   },
+  "mstan/MegamanX3SNESRecomp": {
+   "id": "megamanx3snesrecomp",
+   "easy": false,
+   "own": false
+  },
   "mstan/MegaManX4Recomp": {
    "id": "megamanx4recomp",
    "easy": false,
@@ -3381,18 +3406,21 @@
   },
   "n64hub/mario-party-2-recomp": {
    "id": "mario-party-2-recomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-16"
   },
   "n64hub/mario-party-3-recomp": {
    "id": "mario-party-3-recomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-16"
   },
   "n64hub/mario-party-recomp": {
    "id": "mario-party-recomp",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-16"
   },
   "n64hub/rayman-2-recomp": {
    "id": "rayman-2-recomp",
@@ -3537,6 +3565,11 @@
   },
   "novapowers0/BloodyRoar2Recomp": {
    "id": "bloodyroar2recomp",
+   "easy": false,
+   "own": false
+  },
+  "novapowers0/DBZ-Budokai-1-HD-Collection": {
+   "id": "dbz-budokai-1-hd-collection",
    "easy": false,
    "own": false
   },
@@ -4049,7 +4082,7 @@
   "ral1009/NSMBWiicompiled": {
    "id": "nsmbwiicompiled",
    "easy": false,
-   "own": false
+   "own": true
   },
   "Ramasanjaya22/SkywardRecomp": {
    "id": "skywardrecomp",
@@ -5711,6 +5744,11 @@
   },
   "YesterMester/TheSimpsonsGameRecomp": {
    "id": "thesimpsonsgamerecomp",
+   "easy": false,
+   "own": false
+  },
+  "yishirou-01/wasteland-recomp": {
+   "id": "wasteland-recomp",
    "easy": false,
    "own": false
   },
