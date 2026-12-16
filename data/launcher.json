@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:21:03.949Z",
+ "generatedAt": "2026-12-16T21:15:43.055Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -2486,8 +2486,9 @@
   },
   "kerokline/BreathOfFire3PCPort": {
    "id": "breathoffire3pcport",
-   "easy": false,
-   "own": true
+   "easy": true,
+   "own": true,
+   "since": "2026-12-16"
   },
   "KevinL50-sysadmin/F1-06-PC": {
    "id": "f1-06-pc",
