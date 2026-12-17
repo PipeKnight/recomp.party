@@ -704,7 +704,7 @@
   },
   "wikipedia": "BioShock",
   "igdb": "bioshock",
-  "mobygames": "bioshock",
+  "mobygames": "bioshock-limited-edition",
   "cover": {
    "igdbImage": "co2mli",
    "width": 400,
@@ -1509,7 +1509,7 @@
   },
   "wikipedia": "Assassin's Creed II",
   "igdb": "assassin-s-creed-ii",
-  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities-secret-lo",
+  "mobygames": "assassins-creed-ii-sequence-13-bonfire-of-the-vanities",
   "cover": {
    "igdbImage": "co1rcf",
    "width": 400,
@@ -1590,7 +1590,7 @@
   ],
   "wikipedia": "Need for Speed: Carbon",
   "igdb": "need-for-speed-carbon",
-  "mobygames": "need-for-speed-carbon-collectors-edition",
+  "mobygames": "need-for-speed-carbon",
   "cover": {
    "igdbImage": "co209k",
    "width": 400,
@@ -2103,7 +2103,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-special-edition",
+  "mobygames": "call-of-duty-3",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2371,10 +2371,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co5x34",
+   "igdbImage": "co3vzn",
    "width": 400,
    "height": 533
   }
@@ -2741,10 +2741,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co2cjq",
+   "igdbImage": "co20of",
    "width": 400,
    "height": 533
   }
@@ -3733,7 +3733,7 @@
   },
   "wikipedia": "Rayman Origins",
   "igdb": "rayman-origins",
-  "mobygames": "rayman-origins",
+  "mobygames": "rayman-origins-collectors-edition",
   "cover": {
    "igdbImage": "co1v7k",
    "width": 400,
@@ -4668,7 +4668,7 @@
   ],
   "wikipedia": "Harry Potter and the Chamber of Secrets (video game)",
   "igdb": "harry-potter-and-the-chamber-of-secrets",
-  "mobygames": "harry-potter-and-the-chamber-of-secrets",
+  "mobygames": "harry-potter-and-the-chamber-of-secrets__",
   "cover": {
    "igdbImage": "co20dl",
    "width": 400,
@@ -5540,7 +5540,7 @@
   },
   "wikipedia": "Bayonetta (video game)",
   "igdb": "bayonetta",
-  "mobygames": "bayonetta-climax-edition",
+  "mobygames": "bayonetta",
   "cover": {
    "igdbImage": "co8nf4",
    "width": 400,
@@ -6591,7 +6591,7 @@
   },
   "wikipedia": "Borderlands 2",
   "igdb": "borderlands-2",
-  "mobygames": "borderlands-2_",
+  "mobygames": "borderlands-2-deluxe-vault-hunters-collectors-edition",
   "cover": {
    "igdbImage": "co9ba3",
    "width": 400,
@@ -8559,7 +8559,7 @@
   "series": [],
   "wikipedia": "Scarface: The World Is Yours",
   "igdb": "scarface-the-world-is-yours",
-  "mobygames": "scarface-the-world-is-yours-collectors-edition",
+  "mobygames": "scarface-the-world-is-yours",
   "cover": {
    "igdbImage": "co1ozp",
    "width": 400,
@@ -8669,7 +8669,7 @@
   },
   "wikipedia": "Jade Empire",
   "igdb": "jade-empire",
-  "mobygames": "jade-empire",
+  "mobygames": "jade-empire-limited-edition",
   "cover": {
    "igdbImage": "co21x1",
    "width": 400,
@@ -8721,10 +8721,10 @@
    "msstore": "c098fgnmts8f"
   },
   "wikipedia": "Sonic Unleashed",
-  "igdb": "sonic-unleashed",
+  "igdb": "sonic-unleashed--2",
   "mobygames": "sonic-unleashed",
   "cover": {
-   "igdbImage": "co2v6p",
+   "igdbImage": "cocsg8",
    "width": 400,
    "height": 533
   }
@@ -8928,10 +8928,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition",
+  "igdb": "deadly-premonition-directors-cut",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cobmod",
+   "igdbImage": "cob3oz",
    "width": 400,
    "height": 533
   }
@@ -10288,7 +10288,7 @@
   },
   "wikipedia": "Rayman 3: Hoodlum Havoc",
   "igdb": "rayman-3-hoodlum-havoc",
-  "mobygames": "rayman-3-hoodlum-havoc",
+  "mobygames": "rayman-10th-anniversary_",
   "cover": {
    "igdbImage": "co3jky",
    "width": 400,
@@ -13040,10 +13040,10 @@
   ],
   "series": [],
   "wikipedia": "Gauntlet Dark Legacy",
-  "igdb": "gauntlet-dark-legacy--1",
-  "mobygames": "gauntlet-dark-legacy_",
+  "igdb": "gauntlet-dark-legacy",
+  "mobygames": "gauntlet-dark-legacy",
   "cover": {
-   "igdbImage": "co7yjd",
+   "igdbImage": "co3kry",
    "width": 400,
    "height": 533
   }
@@ -15045,7 +15045,7 @@
   },
   "wikipedia": "Castlevania: Rondo of Blood",
   "igdb": "castlevania-rondo-of-blood--2",
-  "mobygames": "akumajo-dracula-x-chi-no-rondo",
+  "mobygames": "castlevania-rondo-of-blood",
   "cover": {
    "igdbImage": "co20dk",
    "width": 400,
@@ -15120,7 +15120,7 @@
   ],
   "wikipedia": "Army of Two: The 40th Day",
   "igdb": "army-of-two-the-40th-day",
-  "mobygames": "army-of-two-the-40th-day_",
+  "mobygames": "army-of-two-the-40th-day",
   "cover": {
    "igdbImage": "co2n8d",
    "width": 400,
@@ -15957,7 +15957,7 @@
   },
   "wikipedia": "Dead or Alive (video game)",
   "igdb": "dead-or-alive",
-  "mobygames": "dead-or-alive",
+  "mobygames": "dead-or-alive-limited-edition",
   "cover": {
    "igdbImage": "coablk",
    "width": 400,
@@ -16969,7 +16969,7 @@
   "series": [],
   "wikipedia": "The House of the Dead 4",
   "igdb": "the-house-of-the-dead-4",
-  "mobygames": "house-of-the-dead-4-special",
+  "mobygames": "house-of-the-dead-4",
   "cover": {
    "igdbImage": "co2iti",
    "width": 400,
@@ -18021,10 +18021,10 @@
    "Bloody Roar"
   ],
   "wikipedia": "Bloody Roar Extreme",
-  "igdb": "bloody-roar-primal-fury",
+  "igdb": "bloody-roar-extreme",
   "mobygames": "bloody-roar-primal-fury",
   "cover": {
-   "igdbImage": "co4t49",
+   "igdbImage": "co7xrq",
    "width": 400,
    "height": 533
   }
@@ -19222,7 +19222,7 @@
   ],
   "wikipedia": "Gears of War: Judgment",
   "igdb": "gears-of-war-judgment",
-  "mobygames": "gears-of-war-judgment-limited-edition",
+  "mobygames": "gears-of-war-judgment",
   "cover": {
    "igdbImage": "co2y2a",
    "width": 400,
@@ -20379,7 +20379,7 @@
   },
   "wikipedia": "Shin Megami Tensei IV",
   "igdb": "shin-megami-tensei-iv",
-  "mobygames": "shin-megami-tensei-iv-limited-edition",
+  "mobygames": "shin-megami-tensei-iv",
   "cover": {
    "igdbImage": "co1n26",
    "width": 400,
@@ -21408,7 +21408,7 @@
   "series": [],
   "wikipedia": "Mario Kart: Double Dash",
   "igdb": "mario-kart-double-dash",
-  "mobygames": "mario-kart-double-dash",
+  "mobygames": "mario-kart-double-dash-special-edition",
   "cover": {
    "igdbImage": "co7ndu",
    "width": 400,
@@ -24534,10 +24534,10 @@
   ],
   "series": [],
   "wikipedia": "Shadow of the Colossus (2018 video game)",
-  "igdb": "shadow-of-the-colossus--1",
+  "igdb": "shadow-of-the-colossus-special-edition",
   "mobygames": "shadow-of-the-colossus_",
   "cover": {
-   "igdbImage": "cobmel",
+   "igdbImage": "co2g0e",
    "width": 400,
    "height": 533
   }

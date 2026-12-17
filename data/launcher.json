@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:51:20.652Z",
+ "generatedAt": "2026-12-17T06:08:55.028Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -306,6 +306,11 @@
    "easy": false,
    "own": false
   },
+  "Anthonyp85/Psi-Ops-The-Mindgate-Conspiracy-ReComp": {
+   "id": "psi-ops-the-mindgate-conspiracy-recomp",
+   "easy": false,
+   "own": false
+  },
   "Anthonyp85/TheSuffering-Recomp": {
    "id": "thesuffering-recomp",
    "easy": false,
@@ -493,6 +498,11 @@
    "easy": false,
    "own": false
   },
+  "BeyondTomrrow/2K5Remade": {
+   "id": "2k5remade",
+   "easy": false,
+   "own": false
+  },
   "BigDaddyJRich/hctp-recomp": {
    "id": "hctp-recomp",
    "easy": false,
@@ -575,6 +585,11 @@
    "easy": false,
    "own": false
   },
+  "braaap-stututu/PGR3-ReGPU-recomp": {
+   "id": "pgr3-regpu-recomp",
+   "easy": false,
+   "own": false
+  },
   "BrazilianHobbyist/Project-RE-Visited-RE3": {
    "id": "project-re-visited-re3",
    "easy": false,
@@ -607,6 +622,11 @@
   },
   "BTr-RJ/RoadRashTrilogy_Recomp": {
    "id": "roadrashtrilogy-recomp",
+   "easy": false,
+   "own": false
+  },
+  "buasfe/twilight-princess-hd-recomp-windows": {
+   "id": "twilight-princess-hd-recomp-windows",
    "easy": false,
    "own": false
   },
@@ -848,6 +868,11 @@
    "easy": false,
    "own": false
   },
+  "conongnang/totk-sw2-recomp": {
+   "id": "totk-sw2-recomp",
+   "easy": false,
+   "own": false
+  },
   "cookingwithsimon/Skate1Recompiled": {
    "id": "skate1recompiled",
    "easy": false,
@@ -925,6 +950,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-02"
+  },
+  "dafioram/dead-space-mobile-pc": {
+   "id": "dead-space-mobile-pc",
+   "easy": false,
+   "own": false
   },
   "DahSidiAbdallah/ConkerBFDReloaded": {
    "id": "conkerbfdreloaded",
@@ -1794,6 +1824,11 @@
    "easy": false,
    "own": false
   },
+  "GTTeancum/Vigilante-8-recomp": {
+   "id": "vigilante-8-recomp",
+   "easy": false,
+   "own": false
+  },
   "GTTeancum/xmen-mutant-academy-2-pc": {
    "id": "xmen-mutant-academy-2-pc",
    "easy": false,
@@ -1985,6 +2020,11 @@
   },
   "hk21x/50cent-recomp": {
    "id": "50cent-recomp",
+   "easy": false,
+   "own": false
+  },
+  "hk21x/fightnight2-recomp": {
+   "id": "fightnight2-recomp",
    "easy": false,
    "own": false
   },
@@ -2322,8 +2362,9 @@
   },
   "JonathanDC64/FFCCEOT-Recomp": {
    "id": "ffcceot-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "Jorge262007/FFTARecomp": {
    "id": "fftarecomp",
@@ -2634,9 +2675,8 @@
   },
   "linkssy2/UrbanChaosRiotResponseBurnerEdition": {
    "id": "urbanchaosriotresponseburneredition",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-13"
+   "easy": false,
+   "own": false
   },
   "linuxopt/mp4-recomp": {
    "id": "mp4-recomp",
@@ -3140,6 +3180,11 @@
    "easy": false,
    "own": true
   },
+  "MorpheusCode117/xc1de-ns2-recomp": {
+   "id": "xc1de-ns2-recomp",
+   "easy": false,
+   "own": false
+  },
   "Mortify7612/RallisportChallenge2-decomp": {
    "id": "rallisportchallenge2-decomp",
    "easy": false,
@@ -3183,6 +3228,11 @@
   },
   "mrbaazzman/Asphalt5-Native": {
    "id": "asphalt5-native",
+   "easy": false,
+   "own": false
+  },
+  "mrnecromancer247/ghostbusters-reconnected": {
+   "id": "ghostbusters-reconnected",
    "easy": false,
    "own": false
   },
@@ -3231,10 +3281,20 @@
    "easy": false,
    "own": false
   },
+  "mstan/DuckHuntNESRecomp": {
+   "id": "duckhuntnesrecomp",
+   "easy": false,
+   "own": false
+  },
   "mstan/EmeraldRecomp": {
    "id": "emeraldrecomp",
    "easy": false,
    "own": true
+  },
+  "mstan/FaxanaduRecomp": {
+   "id": "faxanadurecomp",
+   "easy": false,
+   "own": false
   },
   "mstan/FireRedLeafGreenRecomp": {
    "id": "fireredleafgreenrecomp",
@@ -3258,6 +3318,11 @@
   },
   "mstan/MarioTennisVirtualBoyRecomp": {
    "id": "mariotennisvirtualboyrecomp",
+   "easy": false,
+   "own": false
+  },
+  "mstan/Megaman3NESRecomp": {
+   "id": "megaman3nesrecomp",
    "easy": false,
    "own": false
   },
@@ -3296,6 +3361,11 @@
    "easy": false,
    "own": false
   },
+  "mstan/MetroidNESRecomp": {
+   "id": "metroidnesrecomp",
+   "easy": false,
+   "own": false
+  },
   "mstan/MetroidPrimeHuntersRecomp": {
    "id": "metroidprimehuntersrecomp",
    "easy": false,
@@ -3303,6 +3373,11 @@
   },
   "mstan/MinishCapRecomp": {
    "id": "minishcaprecomp",
+   "easy": false,
+   "own": false
+  },
+  "mstan/PokemonRedAndBlueRecomp": {
+   "id": "pokemonredandbluerecomp",
    "easy": false,
    "own": false
   },
@@ -3703,6 +3778,16 @@
    "easy": false,
    "own": false
   },
+  "omegakatana92/PepsimanRecomp": {
+   "id": "pepsimanrecomp",
+   "easy": false,
+   "own": false
+  },
+  "omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp": {
+   "id": "samuai-shodown-warriors-rage-recomp",
+   "easy": false,
+   "own": false
+  },
   "open-goal/jak-project": {
    "id": "jak-project",
    "easy": false,
@@ -3801,6 +3886,11 @@
   },
   "Pallypots/ProjectOogie": {
    "id": "projectoogie",
+   "easy": false,
+   "own": false
+  },
+  "PanosK92/sega_gt_online_recompilation": {
+   "id": "sega-gt-online-recompilation",
    "easy": false,
    "own": false
   },
@@ -4410,6 +4500,11 @@
    "own": true,
    "since": "2026-11-17"
   },
+  "saulob/catherine-full-body-pc": {
+   "id": "catherine-full-body-pc",
+   "easy": false,
+   "own": false
+  },
   "saulob/crackdown-xbox360-recompiled": {
    "id": "crackdown-xbox360-recompiled",
    "easy": false,
@@ -4439,6 +4534,11 @@
   },
   "saulob/hard-corps-uprising-recompiled": {
    "id": "hard-corps-uprising-recompiled",
+   "easy": false,
+   "own": false
+  },
+  "saulob/iron-man-2-recompiled": {
+   "id": "iron-man-2-recompiled",
    "easy": false,
    "own": false
   },
@@ -4657,6 +4757,11 @@
   },
   "SlickAmogus/sh1pc": {
    "id": "silent-hill-decomp",
+   "easy": false,
+   "own": false
+  },
+  "sm35recomp/sm35recomp": {
+   "id": "sm35recomp",
    "easy": false,
    "own": false
   },
@@ -5268,6 +5373,11 @@
    "easy": false,
    "own": false
   },
+  "TheOmega-hash/Golden-Axe_Recomp_HD": {
+   "id": "golden-axe-recomp-hd",
+   "easy": false,
+   "own": false
+  },
   "TheRealAfsan/Shinobi-PS2-Recomp": {
    "id": "shinobi-ps2-recomp",
    "easy": true,
@@ -5811,6 +5921,11 @@
    "easy": false,
    "own": false
   },
+  "YeOldPress/alttp-dx": {
+   "id": "alttp-dx",
+   "easy": false,
+   "own": false
+  },
   "YesterMester/TheSimpsonsGameRecomp": {
    "id": "thesimpsonsgamerecomp",
    "easy": false,
@@ -5871,6 +5986,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-02"
+  },
+  "ZacheerKour/desert-breeze-dust": {
+   "id": "desert-breeze-dust",
+   "easy": false,
+   "own": false
   },
   "Zaxaerith/SuperMarioWorld2YoshisIslandRecomp": {
    "id": "supermarioworld2yoshisislandrecomp",
@@ -5935,6 +6055,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-08"
+  },
+  "ZinexDa/sonic-the-fighters-recomp": {
+   "id": "sonic-the-fighters-recomp",
+   "easy": false,
+   "own": false
   },
   "ZloiKILLER/nfshp2-port-win": {
    "id": "nfshp2-port-win",
