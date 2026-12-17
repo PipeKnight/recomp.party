@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion_",
+  "mobygames": "elder-scrolls-iv-oblivion",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -1478,7 +1478,7 @@
   },
   "wikipedia": "Call of Duty: World at War",
   "igdb": "call-of-duty-world-at-war",
-  "mobygames": "call-of-duty-world-at-war-limited-collectors-edition",
+  "mobygames": "call-of-duty-world-at-war",
   "cover": {
    "igdbImage": "co1wl8",
    "width": 400,
@@ -4150,10 +4150,10 @@
   ],
   "series": [],
   "wikipedia": "Donald Duck: Goin' Quackers",
-  "igdb": "disneys-donald-duck-goin-quackers",
+  "igdb": "disneys-donald-duck-goin-quackers--1",
   "mobygames": "disneys-donald-duck-goin-quackers",
   "cover": {
-   "igdbImage": "co31a1",
+   "igdbImage": "co434q",
    "width": 400,
    "height": 533
   }
@@ -4694,7 +4694,7 @@
   ],
   "wikipedia": "Harry Potter and the Chamber of Secrets (video game)",
   "igdb": "harry-potter-and-the-chamber-of-secrets",
-  "mobygames": "harry-potter-and-the-chamber-of-secrets",
+  "mobygames": "harry-potter-and-the-chamber-of-secrets_",
   "cover": {
    "igdbImage": "co20dl",
    "width": 400,
@@ -6504,7 +6504,7 @@
   },
   "wikipedia": "Tom Clancy's Splinter Cell: Double Agent",
   "igdb": "tom-clancy-s-splinter-cell-double-agent",
-  "mobygames": "tom-clancys-splinter-cell-double-agent-limited-collectors-editio",
+  "mobygames": "tom-clancys-splinter-cell-double-agent",
   "cover": {
    "igdbImage": "co1ypg",
    "width": 400,
@@ -8102,7 +8102,7 @@
   },
   "wikipedia": "Sonic Adventure 2",
   "igdb": "sonic-adventure-2",
-  "mobygames": "sonic-adventure-2-10th-anniversary-birthday-pack",
+  "mobygames": "sonic-adventure-2",
   "cover": {
    "igdbImage": "cobqpd",
    "width": 400,
@@ -8719,10 +8719,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire",
-  "mobygames": "jade-empire",
+  "igdb": "jade-empire-special-edition",
+  "mobygames": "jade-empire-special-edition",
   "cover": {
-   "igdbImage": "co21x1",
+   "igdbImage": "co21x0",
    "width": 400,
    "height": 533
   }
@@ -11711,10 +11711,10 @@
   ],
   "series": [],
   "wikipedia": "Space Station Silicon Valley",
-  "igdb": "space-station-silicon-valley",
+  "igdb": "space-station-silicon-valley--1",
   "mobygames": "space-station-silicon-valley",
   "cover": {
-   "igdbImage": "co3woq",
+   "igdbImage": "co4b53",
    "width": 400,
    "height": 533
   }
@@ -12380,7 +12380,7 @@
   ],
   "wikipedia": "WWE SmackDown vs. Raw 2008",
   "igdb": "wwe-smackdown-vs-raw-2008",
-  "mobygames": "wwe-smackdown-vs-raw-2008-high-flyer-edition",
+  "mobygames": "wwe-smackdown-vs-raw-2008",
   "cover": {
    "igdbImage": "co1pob",
    "width": 400,
@@ -14750,7 +14750,7 @@
   },
   "wikipedia": "The Settlers IV",
   "igdb": "the-settlers-fourth-edition",
-  "mobygames": "die-siedler-iv-community-pack",
+  "mobygames": "settlers-iv-gold-edition",
   "cover": {
    "igdbImage": "cobeyv",
    "width": 400,
@@ -21196,7 +21196,7 @@
   },
   "wikipedia": "Killzone Shadow Fall",
   "igdb": "killzone-shadow-fall",
-  "mobygames": "killzone-shadow-fall-bastille-day-skin-pack",
+  "mobygames": "killzone-shadow-fall",
   "cover": {
    "igdbImage": "co1v40",
    "width": 400,
@@ -22287,10 +22287,10 @@
    "Tiger Woods PGA Tour"
   ],
   "wikipedia": "Tiger Woods PGA Tour 2004",
-  "igdb": "tiger-woods-pga-tour-2004",
+  "igdb": "tiger-woods-pga-tour-2004--1",
   "mobygames": "tiger-woods-pga-tour-2004",
   "cover": {
-   "igdbImage": "co97y4",
+   "igdbImage": "co97y3",
    "width": 400,
    "height": 533
   }
@@ -23333,7 +23333,7 @@
   },
   "wikipedia": "Call of Duty: Advanced Warfare",
   "igdb": "call-of-duty-advanced-warfare",
-  "mobygames": "call-of-duty-advanced-warfare-gold-edition",
+  "mobygames": "call-of-duty-advanced-warfare",
   "cover": {
    "igdbImage": "co1wky",
    "width": 400,

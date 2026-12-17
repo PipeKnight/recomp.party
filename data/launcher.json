@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:23:41.363Z",
+ "generatedAt": "2026-12-17T22:17:33.641Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -148,8 +148,9 @@
   },
   "aikatore/recvx-enhanced-port": {
    "id": "recvx-enhanced-port",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "AjncSystem/ShadowOfTheColossus-PC": {
    "id": "shadowofthecolossus-pc",
@@ -2058,8 +2059,9 @@
   },
   "himdo/Fable-2-Recomp": {
    "id": "fable-2-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "hk21x/007-agentunderfire-recomp": {
    "id": "007-agentunderfire-recomp",
@@ -2782,8 +2784,9 @@
   },
   "LomoXSoft/AfroSamuraiRecomp": {
    "id": "afrosamurairecomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-": {
    "id": "hulk-ultimate-destruction-recomp-xbox-ver",
@@ -3264,6 +3267,11 @@
    "easy": false,
    "own": false
   },
+  "MorpheusCode117/xc3-ns2-recomp": {
+   "id": "xc3-ns2-recomp-2",
+   "easy": false,
+   "own": false
+  },
   "Mortify7612/RallisportChallenge2-decomp": {
    "id": "rallisportchallenge2-decomp",
    "easy": false,
@@ -3552,9 +3560,8 @@
   },
   "MysteriousAeon/rayman3-hd-recompiled": {
    "id": "rayman3-hd-recompiled",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-06"
+   "easy": false,
+   "own": false
   },
   "n0madic/Soulcalibur2HD-recomp": {
    "id": "soulcalibur2hd-recomp",
