@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:08:55.028Z",
+ "generatedAt": "2026-12-17T13:22:03.630Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -272,6 +272,11 @@
   },
   "andrebrumdev/gow2-recomp": {
    "id": "gow2-recomp",
+   "easy": false,
+   "own": false
+  },
+  "AndrewAltimit/legend-of-legaia-re": {
+   "id": "legend-of-legaia-re",
    "easy": false,
    "own": false
   },
@@ -871,7 +876,7 @@
   "conongnang/totk-sw2-recomp": {
    "id": "totk-sw2-recomp",
    "easy": false,
-   "own": false
+   "own": true
   },
   "cookingwithsimon/Skate1Recompiled": {
    "id": "skate1recompiled",
@@ -969,8 +974,9 @@
   },
   "dalves408/halo2-recomp": {
    "id": "halo2-recomp",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "dalves408/mvsc2-recomp": {
    "id": "mvsc2-recomp",
@@ -1051,6 +1057,16 @@
   },
   "DarthMDev/pmd-sky-recomp": {
    "id": "pmd-sky-recomp",
+   "easy": false,
+   "own": false
+  },
+  "davidptrssvea/HOTD-4-Special-recomp": {
+   "id": "hotd-4-special-recomp",
+   "easy": false,
+   "own": false
+  },
+  "davidptrssvea/HOTD-EX-recomp": {
+   "id": "hotd-ex-recomp",
    "easy": false,
    "own": false
   },
@@ -2675,8 +2691,9 @@
   },
   "linkssy2/UrbanChaosRiotResponseBurnerEdition": {
    "id": "urbanchaosriotresponseburneredition",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-17"
   },
   "linuxopt/mp4-recomp": {
    "id": "mp4-recomp",
@@ -3716,6 +3733,11 @@
    "own": true,
    "since": "2026-11-05"
   },
+  "oakosb/xc3-ns2-recomp": {
+   "id": "xc3-ns2-recomp",
+   "easy": false,
+   "own": false
+  },
   "OAleex/MojoRecomp": {
    "id": "mojorecomp",
    "easy": false,
@@ -4065,6 +4087,11 @@
    "easy": true,
    "own": true,
    "since": "2026-11-05"
+  },
+  "PresidentRaptor/Ace-Combat-04-PC-Port": {
+   "id": "ace-combat-04-pc-port",
+   "easy": false,
+   "own": false
   },
   "previouslevelgames/recharged": {
    "id": "recharged",
@@ -5497,6 +5524,11 @@
   },
   "ToShredsYouSay/RumbleRecomp": {
    "id": "rumblerecomp",
+   "easy": false,
+   "own": false
+  },
+  "Toyz/piney_apples": {
+   "id": "piney-apples",
    "easy": false,
    "own": false
   },
