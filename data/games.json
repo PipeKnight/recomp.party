@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion",
+  "mobygames": "elder-scrolls-iv-oblivion_",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -761,6 +761,32 @@
   "mobygames": "fracture",
   "cover": {
    "igdbImage": "co4v6f",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q82050": {
+  "title": "Tales of the Abyss",
+  "year": 2005,
+  "released": "2005-12-15",
+  "developers": [
+   "Namco Tales Studio"
+  ],
+  "publishers": [
+   "Namco"
+  ],
+  "genres": [
+   "action role-playing game",
+   "role-playing video game"
+  ],
+  "series": [
+   "Tales"
+  ],
+  "wikipedia": "Tales of the Abyss",
+  "igdb": "tales-of-the-abyss",
+  "mobygames": "tales-of-the-abyss",
+  "cover": {
+   "igdbImage": "co4yw8",
    "width": 400,
    "height": 533
   }
@@ -1452,7 +1478,7 @@
   },
   "wikipedia": "Call of Duty: World at War",
   "igdb": "call-of-duty-world-at-war",
-  "mobygames": "call-of-duty-world-at-war",
+  "mobygames": "call-of-duty-world-at-war-limited-collectors-edition",
   "cover": {
    "igdbImage": "co1wl8",
    "width": 400,
@@ -2741,10 +2767,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co2cjq",
+   "igdbImage": "co20of",
    "width": 400,
    "height": 533
   }
@@ -6478,7 +6504,7 @@
   },
   "wikipedia": "Tom Clancy's Splinter Cell: Double Agent",
   "igdb": "tom-clancy-s-splinter-cell-double-agent",
-  "mobygames": "tom-clancys-splinter-cell-double-agent",
+  "mobygames": "tom-clancys-splinter-cell-double-agent-limited-collectors-editio",
   "cover": {
    "igdbImage": "co1ypg",
    "width": 400,
@@ -8076,7 +8102,7 @@
   },
   "wikipedia": "Sonic Adventure 2",
   "igdb": "sonic-adventure-2",
-  "mobygames": "sonic-adventure-2",
+  "mobygames": "sonic-adventure-2-10th-anniversary-birthday-pack",
   "cover": {
    "igdbImage": "cobqpd",
    "width": 400,
@@ -8461,7 +8487,7 @@
   "series": [],
   "wikipedia": "Iron Man 2 (video game)",
   "igdb": "iron-man-2--1",
-  "mobygames": "iron-man-2",
+  "mobygames": "iron-man-2_",
   "cover": {
    "igdbImage": "co6sxm",
    "width": 400,
@@ -8620,6 +8646,31 @@
    "height": 533
   }
  },
+ "Q1142527": {
+  "title": "Tekken Tag Tournament",
+  "year": 1999,
+  "released": "1999-07",
+  "developers": [
+   "Namco"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "genres": [
+   "3D fighting game"
+  ],
+  "series": [
+   "Tekken Tag Tournament"
+  ],
+  "wikipedia": "Tekken Tag Tournament",
+  "igdb": "tekken-tag-tournament",
+  "mobygames": "tekken-tag-tournament",
+  "cover": {
+   "igdbImage": "co84r8",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q1143285": {
   "title": "Streets of Rage",
   "year": 1991,
@@ -8668,10 +8719,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire-special-edition",
-  "mobygames": "jade-empire-special-edition",
+  "igdb": "jade-empire",
+  "mobygames": "jade-empire",
   "cover": {
-   "igdbImage": "co21x0",
+   "igdbImage": "co21x1",
    "width": 400,
    "height": 533
   }
@@ -8928,10 +8979,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition",
+  "igdb": "deadly-premonition-directors-cut",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cobmod",
+   "igdbImage": "cob3oz",
    "width": 400,
    "height": 533
   }
@@ -8955,6 +9006,32 @@
   "mobygames": "wwe-all-stars",
   "cover": {
    "igdbImage": "co4hdw",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q1188513": {
+  "title": "Gravity Rush",
+  "year": 2012,
+  "released": "2012-02-09",
+  "developers": [
+   "Bluepoint Games",
+   "Project Siren"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "genres": [
+   "action-adventure game"
+  ],
+  "series": [
+   "Gravity Rush"
+  ],
+  "wikipedia": "Gravity Rush",
+  "igdb": "gravity-rush",
+  "mobygames": "gravity-rush-remastered",
+  "cover": {
+   "igdbImage": "co5tgy",
    "width": 400,
    "height": 533
   }
@@ -9660,6 +9737,32 @@
   "mobygames": "eternal-darkness-sanitys-requiem",
   "cover": {
    "igdbImage": "co1sa8",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q1265742": {
+  "title": "Dungeon Keeper",
+  "year": 1997,
+  "released": "1997-06-26",
+  "developers": [
+   "Bullfrog Productions"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "genres": [
+   "god game",
+   "real-time strategy"
+  ],
+  "series": [
+   "Dungeon Keeper"
+  ],
+  "wikipedia": "Dungeon Keeper",
+  "igdb": "dungeon-keeper",
+  "mobygames": "dungeon-keeper",
+  "cover": {
+   "igdbImage": "co3wg6",
    "width": 400,
    "height": 533
   }
@@ -12277,7 +12380,7 @@
   ],
   "wikipedia": "WWE SmackDown vs. Raw 2008",
   "igdb": "wwe-smackdown-vs-raw-2008",
-  "mobygames": "wwe-smackdown-vs-raw-2008",
+  "mobygames": "wwe-smackdown-vs-raw-2008-high-flyer-edition",
   "cover": {
    "igdbImage": "co1pob",
    "width": 400,
@@ -13040,10 +13143,10 @@
   ],
   "series": [],
   "wikipedia": "Gauntlet Dark Legacy",
-  "igdb": "gauntlet-dark-legacy--1",
+  "igdb": "gauntlet-dark-legacy",
   "mobygames": "gauntlet-dark-legacy",
   "cover": {
-   "igdbImage": "co7yjd",
+   "igdbImage": "co3kry",
    "width": 400,
    "height": 533
   }
@@ -14647,7 +14750,7 @@
   },
   "wikipedia": "The Settlers IV",
   "igdb": "the-settlers-fourth-edition",
-  "mobygames": "settlers-iv-gold-edition",
+  "mobygames": "die-siedler-iv-community-pack",
   "cover": {
    "igdbImage": "cobeyv",
    "width": 400,
@@ -17862,6 +17965,33 @@
    "height": 533
   }
  },
+ "Q2777742": {
+  "title": "Armored Core V",
+  "year": 2012,
+  "released": "2012-01-26",
+  "developers": [
+   "FromSoftware"
+  ],
+  "publishers": [
+   "Bandai Namco Entertainment",
+   "FromSoftware"
+  ],
+  "genres": [
+   "simulation video game",
+   "third-person shooter"
+  ],
+  "series": [
+   "Armored Core"
+  ],
+  "wikipedia": "Armored Core V",
+  "igdb": "armored-core-v",
+  "mobygames": "armored-core-v",
+  "cover": {
+   "igdbImage": "codyez",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2804858": {
   "title": "'Splosion Man",
   "year": 2009,
@@ -19964,6 +20094,28 @@
    "height": 533
   }
  },
+ "Q3560851": {
+  "title": "Virtual Pro Wrestling 2: Ōdō Keishō",
+  "year": 2000,
+  "released": "2000-01-28",
+  "developers": [
+   "Asmik Ace Entertainment"
+  ],
+  "publishers": [
+   "Asmik Ace Entertainment"
+  ],
+  "genres": [
+   "professional wrestling video game"
+  ],
+  "series": [],
+  "wikipedia": "Virtual Pro Wrestling 2: Ōdō Keishō",
+  "igdb": "virtual-pro-wrestling-2-oudou-keishou",
+  "cover": {
+   "igdbImage": "codh33",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q3560853": {
   "title": "Virtual Pro Wrestling 64",
   "year": 1997,
@@ -20965,6 +21117,32 @@
    "height": 533
   }
  },
+ "Q4943319": {
+  "title": "Bookworm Adventures",
+  "year": 2006,
+  "released": "2006-11-28",
+  "developers": [
+   "PopCap Games"
+  ],
+  "publishers": [
+   "PopCap Games"
+  ],
+  "genres": [
+   "puzzle video game"
+  ],
+  "series": [],
+  "stores": {
+   "steam": "3470"
+  },
+  "wikipedia": "Bookworm Adventures",
+  "igdb": "bookworm-adventures",
+  "mobygames": "bookworm-adventures",
+  "cover": {
+   "igdbImage": "co7jwe",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q5075219": {
   "title": "Alone in the Dark",
   "year": 1992,
@@ -21018,7 +21196,7 @@
   },
   "wikipedia": "Killzone Shadow Fall",
   "igdb": "killzone-shadow-fall",
-  "mobygames": "killzone-shadow-fall",
+  "mobygames": "killzone-shadow-fall-bastille-day-skin-pack",
   "cover": {
    "igdbImage": "co1v40",
    "width": 400,
@@ -23031,6 +23209,33 @@
    "height": 533
   }
  },
+ "Q16266801": {
+  "title": "Hunter: The Reckoning – Redeemer",
+  "year": 2003,
+  "released": "2003-10-28",
+  "developers": [
+   "High Voltage Software"
+  ],
+  "publishers": [
+   "Microsoft Japan",
+   "Vivendi"
+  ],
+  "genres": [
+   "hack and slash",
+   "third-person shooter"
+  ],
+  "series": [
+   "Hunter: The Reckoning"
+  ],
+  "wikipedia": "Hunter: The Reckoning – Redeemer",
+  "igdb": "hunter-the-reckoning-redeemer",
+  "mobygames": "hunter-the-reckoning-redeemer",
+  "cover": {
+   "igdbImage": "co2qdo",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q16267184": {
   "title": "NFL Head Coach 09",
   "year": 2008,
@@ -23128,7 +23333,7 @@
   },
   "wikipedia": "Call of Duty: Advanced Warfare",
   "igdb": "call-of-duty-advanced-warfare",
-  "mobygames": "call-of-duty-advanced-warfare",
+  "mobygames": "call-of-duty-advanced-warfare-gold-edition",
   "cover": {
    "igdbImage": "co1wky",
    "width": 400,
@@ -24050,6 +24255,39 @@
    "fighting game"
   ],
   "series": []
+ },
+ "Q25991770": {
+  "title": "Sonic Mania",
+  "year": 2017,
+  "released": "2017-08-15",
+  "developers": [
+   "Christian Whitehead",
+   "Headcannon",
+   "PagodaWest Games"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "genres": [
+   "platform game"
+  ],
+  "series": [
+   "Sonic the Hedgehog"
+  ],
+  "stores": {
+   "steam": "584400",
+   "eshop": "sonic-mania-switch",
+   "psn": "UP0177-CUSA07023_00-SONICMANIA000000",
+   "msstore": "bxh46nqt9w4q"
+  },
+  "wikipedia": "Sonic Mania",
+  "igdb": "sonic-mania",
+  "mobygames": "sonic-mania",
+  "cover": {
+   "igdbImage": "cob1t0",
+   "width": 400,
+   "height": 533
+  }
  },
  "Q28127331": {
   "title": "Knack 2",

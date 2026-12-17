@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:22:03.630Z",
+ "generatedAt": "2026-12-17T14:23:41.363Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -120,6 +120,11 @@
    "easy": false,
    "own": false
   },
+  "adanft/TekkenTagDecomp": {
+   "id": "tekkentagdecomp",
+   "easy": false,
+   "own": false
+  },
   "Adolini1715/Concrete-Jungle-PC": {
    "id": "concrete-jungle-pc",
    "easy": false,
@@ -209,6 +214,16 @@
   },
   "alexbeavs-ps1-ports/final-fantasy-viii-recomp": {
    "id": "final-fantasy-viii-recomp",
+   "easy": false,
+   "own": false
+  },
+  "alexbeavs-ps1-ports/metal-gear-solid-recomp": {
+   "id": "metal-gear-solid-recomp",
+   "easy": false,
+   "own": false
+  },
+  "alexbeavs-ps1-ports/resident-evil-3-recomp": {
+   "id": "resident-evil-3-recomp",
    "easy": false,
    "own": false
   },
@@ -348,6 +363,11 @@
   },
   "arieco57/bo3-recomp": {
    "id": "bo3-recomp",
+   "easy": false,
+   "own": false
+  },
+  "ArmDucks/DigimonWorld3-Recomp": {
+   "id": "digimonworld3-recomp",
    "easy": false,
    "own": false
   },
@@ -978,6 +998,12 @@
    "own": true,
    "since": "2026-12-17"
   },
+  "dalves408/hunter-redeemer-recomp": {
+   "id": "hunter-redeemer-recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-12-10"
+  },
   "dalves408/mvsc2-recomp": {
    "id": "mvsc2-recomp",
    "easy": true,
@@ -1216,6 +1242,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-13"
+  },
+  "dkfans/keeperfx": {
+   "id": "keeperfx",
+   "easy": false,
+   "own": false
   },
   "doc-haz/infinite-undiscovery-recomp": {
    "id": "infinite-undiscovery-recomp",
@@ -1639,6 +1670,12 @@
    "id": "dw2003recomp",
    "easy": false,
    "own": false
+  },
+  "GenissonEmilio/ShadowOfTheColossusPC": {
+   "id": "shadowofthecolossuspc",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-13"
   },
   "geno55/kigold-recomp": {
    "id": "kigold-recomp",
@@ -2267,6 +2304,11 @@
    "easy": false,
    "own": false
   },
+  "jcoker85/TwistedMetal1234Recomp": {
+   "id": "twistedmetal1234recomp",
+   "easy": false,
+   "own": false
+  },
   "jcsix694/def-jam-vendetta-recomp": {
    "id": "def-jam-vendetta-recomp",
    "easy": false,
@@ -2312,6 +2354,11 @@
   },
   "JEschete/VS-NativePort": {
    "id": "vs-nativeport",
+   "easy": false,
+   "own": false
+  },
+  "jessetbh/VPW2Recomp": {
+   "id": "vpw2recomp",
    "easy": false,
    "own": false
   },
@@ -2760,6 +2807,11 @@
    "own": true,
    "since": "2026-12-10"
   },
+  "LostTheCodeInside/tales-of-the-abyss-rebirth-pc": {
+   "id": "tales-of-the-abyss-rebirth-pc",
+   "easy": false,
+   "own": true
+  },
   "LucaPazienza/gravityrush_pc": {
    "id": "gravityrush-pc",
    "easy": false,
@@ -2887,6 +2939,11 @@
   },
   "masterspike52/reDAHM": {
    "id": "redahm",
+   "easy": false,
+   "own": false
+  },
+  "masterspike52/reNut": {
+   "id": "renut",
    "easy": false,
    "own": false
   },
@@ -3111,6 +3168,11 @@
   },
   "Mikompilation/MikuPan": {
    "id": "mikupan",
+   "easy": false,
+   "own": false
+  },
+  "Mikompilation/ReiPan": {
+   "id": "reipan",
    "easy": false,
    "own": false
   },
@@ -3557,6 +3619,11 @@
    "easy": false,
    "own": true
   },
+  "N900x4/HauntingGround-Recomp-Project": {
+   "id": "hauntingground-recomp-project",
+   "easy": false,
+   "own": false
+  },
   "nacholuver1/Blitz-TheLeague-II-Recomp": {
    "id": "blitz-theleague-ii-recomp",
    "easy": true,
@@ -3616,6 +3683,12 @@
    "easy": true,
    "own": true,
    "since": "2026-11-23"
+  },
+  "NeonLightning/AC1Recomp": {
+   "id": "ac1recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-07"
   },
   "neonoxd/MOHRS-XBERecomp": {
    "id": "mohrs-xberecomp",
@@ -3688,6 +3761,17 @@
    "id": "wipeout2k97xl",
    "easy": false,
    "own": false
+  },
+  "noahbaxter/GHClassic": {
+   "id": "ghclassic",
+   "easy": true,
+   "own": false,
+   "since": "2026-10-27"
+  },
+  "NoahVl/Birdman64": {
+   "id": "birdman64",
+   "easy": false,
+   "own": true
   },
   "novapowers0/BloodyRoar2Recomp": {
    "id": "bloodyroar2recomp",
@@ -4671,6 +4755,11 @@
    "easy": false,
    "own": true
   },
+  "shameless-vibecoder/OveredV": {
+   "id": "overedv",
+   "easy": false,
+   "own": false
+  },
   "shaneomac1337/SVR2011-Recomp": {
    "id": "svr2011-recomp",
    "easy": false,
@@ -5081,6 +5170,11 @@
    "easy": true,
    "own": true,
    "since": "2026-12-04"
+  },
+  "tangerineturtle1/Faceship": {
+   "id": "starship-3",
+   "easy": false,
+   "own": false
   },
   "tangerineturtle1/NX2navi": {
    "id": "nx2navi",
