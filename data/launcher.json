@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:39:01.872Z",
+ "generatedAt": "2026-12-18T13:03:24.732Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -2731,8 +2731,9 @@
   },
   "linkssy2/DarkwatchDarkerEdition": {
    "id": "darkwatchdarkeredition",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "linkssy2/RoadRash64Recompiled": {
    "id": "roadrash64recompiled",
@@ -2741,8 +2742,9 @@
   },
   "linkssy2/UrbanChaosRiotResponseBurnerEdition": {
    "id": "urbanchaosriotresponseburneredition",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "linuxopt/mp4-recomp": {
    "id": "mp4-recomp",
@@ -5752,8 +5754,9 @@
   },
   "vfjoo888/SuperTreasure": {
    "id": "supertreasure",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "vfjoo888/SuperWonders": {
    "id": "superwonders",
