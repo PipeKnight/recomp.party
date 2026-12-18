@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:17:33.641Z",
+ "generatedAt": "2026-12-18T05:39:01.872Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -979,8 +979,9 @@
   },
   "dafioram/dead-space-mobile-pc": {
    "id": "dead-space-mobile-pc",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "DahSidiAbdallah/ConkerBFDReloaded": {
    "id": "conkerbfdreloaded",
@@ -1543,8 +1544,9 @@
   },
   "finalpantasy/everybodys-golf-ps4-pc-port": {
    "id": "everybodys-golf-ps4-pc-port",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "finalpantasy/new-pokemon-snap-recomp": {
    "id": "new-pokemon-snap-recomp",
@@ -2729,9 +2731,8 @@
   },
   "linkssy2/DarkwatchDarkerEdition": {
    "id": "darkwatchdarkeredition",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-13"
+   "easy": false,
+   "own": false
   },
   "linkssy2/RoadRash64Recompiled": {
    "id": "roadrash64recompiled",
@@ -2740,9 +2741,8 @@
   },
   "linkssy2/UrbanChaosRiotResponseBurnerEdition": {
    "id": "urbanchaosriotresponseburneredition",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-17"
+   "easy": false,
+   "own": false
   },
   "linuxopt/mp4-recomp": {
    "id": "mp4-recomp",
@@ -2869,8 +2869,9 @@
   },
   "MachinaAeon/RESPeCt": {
    "id": "respect",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "machinebreak/mk9-lauta": {
    "id": "mk9-lauta",
@@ -4291,8 +4292,9 @@
   },
   "rafael-fj/mtf-recompiled": {
    "id": "mtf-recompiled",
-   "easy": false,
-   "own": false
+   "easy": true,
+   "own": true,
+   "since": "2026-12-18"
   },
   "rafaelkenedy/genma-recomp": {
    "id": "genma-recomp",
@@ -5750,9 +5752,8 @@
   },
   "vfjoo888/SuperTreasure": {
    "id": "supertreasure",
-   "easy": true,
-   "own": true,
-   "since": "2026-12-09"
+   "easy": false,
+   "own": false
   },
   "vfjoo888/SuperWonders": {
    "id": "superwonders",
