@@ -110,7 +110,7 @@
   },
   "wikipedia": "Grand Theft Auto V",
   "igdb": "grand-theft-auto-v",
-  "mobygames": "grand-theft-auto-v-special-edition",
+  "mobygames": "grand-theft-auto-v",
   "cover": {
    "igdbImage": "co2lbd",
    "width": 400,
@@ -210,7 +210,7 @@
   ],
   "wikipedia": "Forza Motorsport 4",
   "igdb": "forza-motorsport-4",
-  "mobygames": "forza-motorsport-4",
+  "mobygames": "forza-motorsport-4-limited-collectors-edition",
   "cover": {
    "igdbImage": "co2290",
    "width": 400,
@@ -407,7 +407,7 @@
   },
   "wikipedia": "The Elder Scrolls IV: Oblivion",
   "igdb": "the-elder-scrolls-iv-oblivion",
-  "mobygames": "elder-scrolls-iv-oblivion_",
+  "mobygames": "elder-scrolls-iv-oblivion",
   "cover": {
    "igdbImage": "co8fpz",
    "width": 400,
@@ -704,7 +704,7 @@
   },
   "wikipedia": "BioShock",
   "igdb": "bioshock",
-  "mobygames": "bioshock",
+  "mobygames": "bioshock_",
   "cover": {
    "igdbImage": "co2mli",
    "width": 400,
@@ -1648,6 +1648,31 @@
    "height": 533
   }
  },
+ "Q223381": {
+  "title": "Final Fantasy X",
+  "year": 2001,
+  "released": "2001-07-19",
+  "developers": [
+   "Square"
+  ],
+  "publishers": [
+   "Square"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [
+   "Final Fantasy X subseries"
+  ],
+  "wikipedia": "Final Fantasy X",
+  "igdb": "final-fantasy-x",
+  "mobygames": "final-fantasy-x",
+  "cover": {
+   "igdbImage": "co1tr1",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q229436": {
   "title": "3D Dot Game Heroes",
   "year": 2009,
@@ -2129,7 +2154,7 @@
   },
   "wikipedia": "Call of Duty 3",
   "igdb": "call-of-duty-3",
-  "mobygames": "call-of-duty-3-gold-edition",
+  "mobygames": "call-of-duty-3-special-edition_",
   "cover": {
    "igdbImage": "co1wku",
    "width": 400,
@@ -2397,10 +2422,10 @@
    "eshop": "the-legend-of-zelda-a-link-to-the-past-3ds"
   },
   "wikipedia": "The Legend of Zelda: A Link to the Past",
-  "igdb": "the-legend-of-zelda-a-link-to-the-past--1",
+  "igdb": "the-legend-of-zelda-a-link-to-the-past",
   "mobygames": "legend-of-zelda-a-link-to-the-past",
   "cover": {
-   "igdbImage": "co5x34",
+   "igdbImage": "co3vzn",
    "width": 400,
    "height": 533
   }
@@ -2767,10 +2792,10 @@
   ],
   "series": [],
   "wikipedia": "The Lord of the Rings: The Return of the King (video game)",
-  "igdb": "the-lord-of-the-rings-the-return-of-the-king",
+  "igdb": "the-lord-of-the-rings-the-return-of-the-king--1",
   "mobygames": "lord-of-the-rings-the-return-of-the-king",
   "cover": {
-   "igdbImage": "co20of",
+   "igdbImage": "co2cjq",
    "width": 400,
    "height": 533
   }
@@ -3210,7 +3235,7 @@
   },
   "wikipedia": "New Super Mario Bros. 2",
   "igdb": "new-super-mario-bros-2",
-  "mobygames": "new-super-mario-bros-2-coin-challenge-pack-a",
+  "mobygames": "new-super-mario-bros-2",
   "cover": {
    "igdbImage": "cobaah",
    "width": 400,
@@ -4694,7 +4719,7 @@
   ],
   "wikipedia": "Harry Potter and the Chamber of Secrets (video game)",
   "igdb": "harry-potter-and-the-chamber-of-secrets",
-  "mobygames": "harry-potter-and-the-chamber-of-secrets_",
+  "mobygames": "harry-potter-and-the-chamber-of-secrets",
   "cover": {
    "igdbImage": "co20dl",
    "width": 400,
@@ -4840,7 +4865,7 @@
   },
   "wikipedia": "Resident Evil 2",
   "igdb": "resident-evil-2",
-  "mobygames": "resident-evil-2",
+  "mobygames": "resident-evil-2__",
   "cover": {
    "igdbImage": "co2vz0",
    "width": 400,
@@ -4887,10 +4912,10 @@
    "The Legend of Zelda"
   ],
   "wikipedia": "The Legend of Zelda: Twilight Princess",
-  "igdb": "the-legend-of-zelda-twilight-princess--1",
+  "igdb": "the-legend-of-zelda-twilight-princess",
   "mobygames": "legend-of-zelda-twilight-princess",
   "cover": {
-   "igdbImage": "co3w1h",
+   "igdbImage": "co3mtv",
    "width": 400,
    "height": 533
   }
@@ -5566,7 +5591,7 @@
   },
   "wikipedia": "Bayonetta (video game)",
   "igdb": "bayonetta",
-  "mobygames": "bayonetta",
+  "mobygames": "bayonetta-climax-edition",
   "cover": {
    "igdbImage": "co8nf4",
    "width": 400,
@@ -6136,6 +6161,30 @@
   "mobygames": "gran-turismo-4",
   "cover": {
    "igdbImage": "cocq72",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q850587": {
+  "title": "Vampire Night",
+  "year": 2000,
+  "released": "2000",
+  "developers": [
+   "Sega Wow"
+  ],
+  "publishers": [
+   "Namco"
+  ],
+  "genres": [
+   "light-gun shooter",
+   "vampire video game"
+  ],
+  "series": [],
+  "wikipedia": "Vampire Night",
+  "igdb": "vampire-night",
+  "mobygames": "vampire-night",
+  "cover": {
+   "igdbImage": "co68w4",
    "width": 400,
    "height": 533
   }
@@ -8719,10 +8768,10 @@
    "msstore": "c40fnr9xdvk5"
   },
   "wikipedia": "Jade Empire",
-  "igdb": "jade-empire-special-edition",
-  "mobygames": "jade-empire-limited-edition",
+  "igdb": "jade-empire",
+  "mobygames": "jade-empire",
   "cover": {
-   "igdbImage": "co21x0",
+   "igdbImage": "co21x1",
    "width": 400,
    "height": 533
   }
@@ -8979,10 +9028,10 @@
    "msstore": "c2pnzw9rv706"
   },
   "wikipedia": "Deadly Premonition",
-  "igdb": "deadly-premonition",
+  "igdb": "deadly-premonition-directors-cut",
   "mobygames": "deadly-premonition",
   "cover": {
-   "igdbImage": "cobmod",
+   "igdbImage": "cob3oz",
    "width": 400,
    "height": 533
   }
@@ -11711,10 +11760,10 @@
   ],
   "series": [],
   "wikipedia": "Space Station Silicon Valley",
-  "igdb": "space-station-silicon-valley--1",
+  "igdb": "space-station-silicon-valley",
   "mobygames": "space-station-silicon-valley",
   "cover": {
-   "igdbImage": "co4b53",
+   "igdbImage": "co3woq",
    "width": 400,
    "height": 533
   }
@@ -11838,7 +11887,7 @@
   ],
   "wikipedia": "International Superstar Soccer 2000",
   "igdb": "international-superstar-soccer-2000",
-  "mobygames": "international-superstar-soccer-2000_",
+  "mobygames": "international-superstar-soccer-2000",
   "cover": {
    "igdbImage": "co47qq",
    "width": 400,
@@ -13143,10 +13192,10 @@
   ],
   "series": [],
   "wikipedia": "Gauntlet Dark Legacy",
-  "igdb": "gauntlet-dark-legacy--1",
-  "mobygames": "gauntlet-dark-legacy_",
+  "igdb": "gauntlet-dark-legacy",
+  "mobygames": "gauntlet-dark-legacy",
   "cover": {
-   "igdbImage": "co7yjd",
+   "igdbImage": "co3kry",
    "width": 400,
    "height": 533
   }
@@ -13437,6 +13486,29 @@
   "mobygames": "kirby-air-ride",
   "cover": {
    "igdbImage": "co6nwh",
+   "width": 400,
+   "height": 533
+  }
+ },
+ "Q2182267": {
+  "title": "NASCAR Thunder 2004",
+  "year": 2003,
+  "released": "2003-09-16",
+  "developers": [
+   "Image Space Incorporated"
+  ],
+  "publishers": [
+   "EA Sports"
+  ],
+  "genres": [
+   "racing video game"
+  ],
+  "series": [],
+  "wikipedia": "NASCAR Thunder 2004",
+  "igdb": "nascar-thunder-2004",
+  "mobygames": "nascar-thunder-2004",
+  "cover": {
+   "igdbImage": "co7ydt",
    "width": 400,
    "height": 533
   }
@@ -13983,7 +14055,7 @@
   "series": [],
   "wikipedia": "Skies of Arcadia",
   "igdb": "skies-of-arcadia",
-  "mobygames": "skies-of-arcadia",
+  "mobygames": "skies-of-arcadia-legends",
   "cover": {
    "igdbImage": "co2ojm",
    "width": 400,
@@ -14516,6 +14588,30 @@
    "height": 533
   }
  },
+ "Q2333589": {
+  "title": "Metal Max 3",
+  "year": 2010,
+  "released": "2010-07-29",
+  "developers": [
+   "Cattle Call"
+  ],
+  "publishers": [
+   "Kadokawa Shoten"
+  ],
+  "genres": [
+   "role-playing video game"
+  ],
+  "series": [
+   "Metal Max"
+  ],
+  "wikipedia": "Metal Max 3",
+  "igdb": "metal-max-3",
+  "cover": {
+   "igdbImage": "co8l0k",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q2333813": {
   "title": "Dead or Alive 3",
   "year": 2001,
@@ -14750,7 +14846,7 @@
   },
   "wikipedia": "The Settlers IV",
   "igdb": "the-settlers-fourth-edition",
-  "mobygames": "settlers_",
+  "mobygames": "settlers-iv-gold-edition",
   "cover": {
    "igdbImage": "cobeyv",
    "width": 400,
@@ -15985,10 +16081,10 @@
   ],
   "series": [],
   "wikipedia": "Spider-Man (2002 video game)",
-  "igdb": "spider-man--14",
+  "igdb": "spider-man--6",
   "mobygames": "spider-man______",
   "cover": {
-   "igdbImage": "coarp7",
+   "igdbImage": "co4t0p",
    "width": 400,
    "height": 533
   }
@@ -19663,6 +19759,31 @@
    "height": 533
   }
  },
+ "Q3334435": {
+  "title": "NHL Hitz 2003",
+  "year": 2002,
+  "released": "2002-09-16",
+  "developers": [
+   "EA Jawbreaker"
+  ],
+  "publishers": [
+   "Midway Games"
+  ],
+  "genres": [
+   "ice hockey video game"
+  ],
+  "series": [
+   "NHL Hitz"
+  ],
+  "wikipedia": "NHL Hitz 2003",
+  "igdb": "nhl-hitz-2003",
+  "mobygames": "nhl-hitz-20-03",
+  "cover": {
+   "igdbImage": "co20mr",
+   "width": 400,
+   "height": 533
+  }
+ },
  "Q3337152": {
   "title": "Naughty Bear",
   "year": 2010,
@@ -21490,9 +21611,9 @@
   ],
   "series": [],
   "wikipedia": "God of War video game collections",
-  "igdb": "god-of-war-origins-collection",
+  "igdb": "god-of-war-collection",
   "cover": {
-   "igdbImage": "co2ene",
+   "igdbImage": "co2enh",
    "width": 400,
    "height": 533
   }
@@ -22547,7 +22668,7 @@
   },
   "wikipedia": "The Legend of Zelda: A Link Between Worlds",
   "igdb": "the-legend-of-zelda-a-link-between-worlds",
-  "mobygames": "legend-of-zelda-a-link-between-worlds-special-edition-gold-pack",
+  "mobygames": "legend-of-zelda-a-link-between-worlds",
   "cover": {
    "igdbImage": "co3p0j",
    "width": 400,
@@ -23333,7 +23454,7 @@
   },
   "wikipedia": "Call of Duty: Advanced Warfare",
   "igdb": "call-of-duty-advanced-warfare",
-  "mobygames": "call-of-duty-advanced-warfare-gold-edition",
+  "mobygames": "call-of-duty-advanced-warfare",
   "cover": {
    "igdbImage": "co1wky",
    "width": 400,
@@ -23478,10 +23599,10 @@
    "eshop": "captain-toad-treasure-tracker-3ds"
   },
   "wikipedia": "Captain Toad: Treasure Tracker",
-  "igdb": "captain-toad-treasure-tracker",
+  "igdb": "captain-toad-treasure-tracker--2",
   "mobygames": "captain-toad-treasure-tracker",
   "cover": {
-   "igdbImage": "co213z",
+   "igdbImage": "co6c65",
    "width": 400,
    "height": 533
   }

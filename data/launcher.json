@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:03:24.732Z",
+ "generatedAt": "2026-12-18T14:19:54.762Z",
  "games": {
   "0c0de/splatterhouse-decomp": {
    "id": "splatterhouse-decomp",
@@ -601,6 +601,11 @@
    "easy": false,
    "own": false
   },
+  "boomhower34/NascarThunder2004Recomp": {
+   "id": "nascarthunder2004recomp",
+   "easy": false,
+   "own": false
+  },
   "boricuapab/quest64tale-recompiled": {
    "id": "quest64tale-recompiled",
    "easy": false,
@@ -851,6 +856,11 @@
    "easy": false,
    "own": false
   },
+  "CitrineEchoes/CaptainRecomp": {
+   "id": "captainrecomp",
+   "easy": false,
+   "own": false
+  },
   "citrongames/Dora64": {
    "id": "dora64",
    "easy": false,
@@ -1011,6 +1021,12 @@
    "easy": true,
    "own": true,
    "since": "2026-11-07"
+  },
+  "dalves408/nhlhitz2003recomp": {
+   "id": "nhlhitz2003recomp",
+   "easy": true,
+   "own": true,
+   "since": "2026-11-04"
   },
   "dalves408/nhlhitzpro-recomp": {
    "id": "nhlhitzpro-recomp",
@@ -2844,6 +2860,11 @@
    "own": true,
    "since": "2026-12-06"
   },
+  "lvmaozilinke/MetalMax3-Recompiled": {
+   "id": "metalmax3-recompiled",
+   "easy": false,
+   "own": false
+  },
   "m1ndcrap/Cars-Race-O-Rama-Recompiled": {
    "id": "cars-race-o-rama-recompiled",
    "easy": false,
@@ -4080,6 +4101,11 @@
   },
   "PepperBelly01/GR2-XBERecomp": {
    "id": "gr2-xberecomp",
+   "easy": false,
+   "own": false
+  },
+  "PepperBelly01/RS3-XBERecomp": {
+   "id": "rs3-xberecomp",
    "easy": false,
    "own": false
   },
